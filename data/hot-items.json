@@ -1,991 +1,973 @@
 {
-  "updated_at": "2026-12-15T12:55:05.182959+08:00",
+  "updated_at": "2026-12-16T00:31:16.479704+08:00",
   "total": 288,
   "platforms": {
-    "ithome_rss": 30,
     "toutiao": 30,
     "douyin": 30,
     "tieba": 29,
     "weibo": 29,
+    "ithome_rss": 30,
     "sspai": 10,
-    "juejin": 20,
-    "arxiv_cl": 30,
     "arxiv_ai": 30,
+    "arxiv_cl": 30,
     "arxiv_cv": 30,
+    "juejin": 20,
     "hn": 20
   },
   "items": [
     {
-      "id": "ithome_rss_71dfd649ff96",
-      "platform": "ithome_rss",
-      "title": "蔚来公布全新 ET5T 座舱预告：主驾零重力座椅、天际屏、氛围灯上车",
-      "url": "https://www.ithome.com/1/041/939.htm",
-      "heat": 5675889356,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193833+08:00"
-    },
-    {
-      "id": "toutiao_92f3b2df1432",
+      "id": "toutiao_130cfd970bf5",
       "platform": "toutiao",
-      "title": "习近平抵达海湖庄园",
-      "url": "https://www.toutiao.com/article/7719353417663037987",
-      "heat": 33608179,
+      "title": "G20“合照热”",
+      "url": "https://www.toutiao.com/trending/7719348065236418602/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719348065236418602%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E2%80%9C%E5%90%88%E7%85%A7%E7%83%AD%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7719348065236418602",
+      "heat": 40441508,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557782+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980025+08:00"
     },
     {
-      "id": "toutiao_c46c06f34fa5",
+      "id": "toutiao_6614d8411195",
+      "platform": "toutiao",
+      "title": "现金为王时代又回来了吗",
+      "url": "https://www.toutiao.com/trending/7719523619813985828/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719523619813985828%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%B0%E9%87%91%E4%B8%BA%E7%8E%8B%E6%97%B6%E4%BB%A3%E5%8F%88%E5%9B%9E%E6%9D%A5%E4%BA%86%E5%90%97%22%7D&rank=&style_id=40132&topic_id=7719523619813985828",
+      "heat": 36592989,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980044+08:00"
+    },
+    {
+      "id": "toutiao_a9f2538d9a78",
+      "platform": "toutiao",
+      "title": "回顾展望G20贸易投资",
+      "url": "https://www.toutiao.com/trending/7719364686739177535/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719364686739177535%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%9E%E9%A1%BE%E5%B1%95%E6%9C%9BG20%E8%B4%B8%E6%98%93%E6%8A%95%E8%B5%84%22%7D&rank=&style_id=40132&topic_id=7719364686739177535",
+      "heat": 33110706,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980049+08:00"
+    },
+    {
+      "id": "toutiao_e4a8a5308186",
+      "platform": "toutiao",
+      "title": "高市早苗求见特朗普为何被拒",
+      "url": "https://www.toutiao.com/trending/7719141459600916507/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719141459600916507%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E6%B1%82%E8%A7%81%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BA%E4%BD%95%E8%A2%AB%E6%8B%92%22%7D&rank=&style_id=40132&topic_id=7719141459600916507",
+      "heat": 29959806,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980053+08:00"
+    },
+    {
+      "id": "toutiao_295e035d1530",
+      "platform": "toutiao",
+      "title": "明年稳楼市方向明确",
+      "url": "https://www.toutiao.com/trending/7719515042449722943/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719515042449722943%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%8E%E5%B9%B4%E7%A8%B3%E6%A5%BC%E5%B8%82%E6%96%B9%E5%90%91%E6%98%8E%E7%A1%AE%22%7D&rank=&style_id=40132&topic_id=7719515042449722943",
+      "heat": 27108753,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980057+08:00"
+    },
+    {
+      "id": "toutiao_5cf6dd127a2c",
+      "platform": "toutiao",
+      "title": "男子肝功能正常却查出肝癌晚期",
+      "url": "https://www.toutiao.com/trending/7719475010679472667/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719475010679472667%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E8%82%9D%E5%8A%9F%E8%83%BD%E6%AD%A3%E5%B8%B8%E5%8D%B4%E6%9F%A5%E5%87%BA%E8%82%9D%E7%99%8C%E6%99%9A%E6%9C%9F%22%7D&rank=&style_id=40132&topic_id=7719475010679472667",
+      "heat": 24529014,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980060+08:00"
+    },
+    {
+      "id": "toutiao_f3b26d85665c",
+      "platform": "toutiao",
+      "title": "兰州牛肉面爱心企业凌晨4点到达震中",
+      "url": "https://www.toutiao.com/trending/7719166888270397503/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719166888270397503%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%B0%E5%B7%9E%E7%89%9B%E8%82%89%E9%9D%A2%E7%88%B1%E5%BF%83%E4%BC%81%E4%B8%9A%E5%87%8C%E6%99%A84%E7%82%B9%E5%88%B0%E8%BE%BE%E9%9C%87%E4%B8%AD%22%7D&rank=&style_id=40132&topic_id=7719166888270397503",
+      "heat": 22194770,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980064+08:00"
+    },
+    {
+      "id": "toutiao_d4e6bbdc9a39",
+      "platform": "toutiao",
+      "title": "中央财办：努力稳住房地产市场",
+      "url": "https://www.toutiao.com/trending/7719119046834749961/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719119046834749961%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E8%B4%A2%E5%8A%9E%EF%BC%9A%E5%8A%AA%E5%8A%9B%E7%A8%B3%E4%BD%8F%E6%88%BF%E5%9C%B0%E4%BA%A7%E5%B8%82%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7719119046834749961",
+      "heat": 20082658,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980068+08:00"
+    },
+    {
+      "id": "toutiao_f7dff29126f4",
+      "platform": "toutiao",
+      "title": "“十五五”开局动能向新 结构向优",
+      "url": "https://www.toutiao.com/trending/7718574362487734310/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718574362487734310%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E5%8D%81%E4%BA%94%E4%BA%94%E2%80%9D%E5%BC%80%E5%B1%80%E5%8A%A8%E8%83%BD%E5%90%91%E6%96%B0+%E7%BB%93%E6%9E%84%E5%90%91%E4%BC%98%22%7D&rank=&style_id=40132&topic_id=7718574362487734310",
+      "heat": 18171541,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980072+08:00"
+    },
+    {
+      "id": "toutiao_6351fce141b2",
       "platform": "toutiao",
       "title": "特朗普亲自安排G20晚宴座次",
-      "url": "https://www.toutiao.com/trending/7719351221202750986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719351221202750986%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7719351221202750986",
-      "heat": 30409938,
+      "url": "https://www.toutiao.com/trending/7719351221202750986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719351221202750986%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7719351221202750986",
+      "heat": 16442290,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557797+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980075+08:00"
     },
     {
-      "id": "toutiao_060d82688bfb",
+      "id": "toutiao_430fc4c1958c",
       "platform": "toutiao",
-      "title": "中国与贸发会议联合发布报告",
-      "url": "https://www.toutiao.com/article/7719232928999359010",
-      "heat": 27516049,
+      "title": "刘亦菲鎏金抹胸礼服造型",
+      "url": "https://www.toutiao.com/trending/7719428727541367334/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%229%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719428727541367334%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%88%98%E4%BA%A6%E8%8F%B2%E9%8E%8F%E9%87%91%E6%8A%B9%E8%83%B8%E7%A4%BC%E6%9C%8D%E9%80%A0%E5%9E%8B%22%7D&rank=&style_id=40132&topic_id=7719428727541367334",
+      "heat": 14877599,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557801+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980079+08:00"
     },
     {
-      "id": "toutiao_8bc647d97b66",
+      "id": "toutiao_9af9b94d6ddd",
       "platform": "toutiao",
-      "title": "武汉积雪深度已达12-15厘米",
-      "url": "https://www.toutiao.com/trending/7719316468380041754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719316468380041754%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E6%B1%89%E7%A7%AF%E9%9B%AA%E6%B7%B1%E5%BA%A6%E5%B7%B2%E8%BE%BE12-15%E5%8E%98%E7%B1%B3%22%7D&rank=&style_id=40132&topic_id=7719316468380041754",
-      "heat": 24897551,
+      "title": "曾毅曾是李玉刚领导",
+      "url": "https://www.toutiao.com/trending/7718788253868408858/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718788253868408858%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9B%BE%E6%AF%85%E6%9B%BE%E6%98%AF%E6%9D%8E%E7%8E%89%E5%88%9A%E9%A2%86%E5%AF%BC%22%7D&rank=&style_id=40132&topic_id=7718788253868408858",
+      "heat": 13461808,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557805+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980082+08:00"
     },
     {
-      "id": "toutiao_a69c8e5839ac",
+      "id": "toutiao_a193577d9238",
       "platform": "toutiao",
-      "title": "高市早苗向美国国旗鞠躬整懵士兵",
-      "url": "https://www.toutiao.com/trending/7719101696349618217/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719101696349618217%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%90%91%E7%BE%8E%E5%9B%BD%E5%9B%BD%E6%97%97%E9%9E%A0%E8%BA%AC%E6%95%B4%E6%87%B5%E5%A3%AB%E5%85%B5%22%7D&rank=&style_id=40132&topic_id=7719101696349618217",
-      "heat": 22528236,
+      "title": "这些降雪天气相关信息都是假的",
+      "url": "https://www.toutiao.com/trending/7719060936727887935/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719060936727887935%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BA%9B%E9%99%8D%E9%9B%AA%E5%A4%A9%E6%B0%94%E7%9B%B8%E5%85%B3%E4%BF%A1%E6%81%AF%E9%83%BD%E6%98%AF%E5%81%87%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7719060936727887935",
+      "heat": 12180748,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557810+08:00"
-    },
-    {
-      "id": "toutiao_b3580aa217f1",
-      "platform": "toutiao",
-      "title": "日本高校学生集体参拜靖国神社",
-      "url": "https://www.toutiao.com/trending/7719192076533039626/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719192076533039626%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E9%AB%98%E6%A0%A1%E5%AD%A6%E7%94%9F%E9%9B%86%E4%BD%93%E5%8F%82%E6%8B%9C%E9%9D%96%E5%9B%BD%E7%A5%9E%E7%A4%BE%22%7D&rank=&style_id=40132&topic_id=7719192076533039626",
-      "heat": 20384391,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557814+08:00"
-    },
-    {
-      "id": "toutiao_16cbcc4a5bd6",
-      "platform": "toutiao",
-      "title": "扶梯积满白雪 路人顺势体验滑行",
-      "url": "https://www.toutiao.com/trending/7719055698600346121/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719055698600346121%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%89%B6%E6%A2%AF%E7%A7%AF%E6%BB%A1%E7%99%BD%E9%9B%AA+%E8%B7%AF%E4%BA%BA%E9%A1%BA%E5%8A%BF%E4%BD%93%E9%AA%8C%E6%BB%91%E8%A1%8C%22%7D&rank=&style_id=40132&topic_id=7719055698600346121",
-      "heat": 18444559,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557818+08:00"
-    },
-    {
-      "id": "toutiao_07090ba7866b",
-      "platform": "toutiao",
-      "title": "普京G20视频发言特朗普微笑观看",
-      "url": "https://www.toutiao.com/trending/7718574912528728107/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718574912528728107%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%99%AE%E4%BA%ACG20%E8%A7%86%E9%A2%91%E5%8F%91%E8%A8%80%E7%89%B9%E6%9C%97%E6%99%AE%E5%BE%AE%E7%AC%91%E8%A7%82%E7%9C%8B%22%7D&rank=&style_id=40132&topic_id=7718574912528728107",
-      "heat": 16689327,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557822+08:00"
-    },
-    {
-      "id": "toutiao_80bbe1fa2cf7",
-      "platform": "toutiao",
-      "title": "先进制造业向“融”发力",
-      "url": "https://www.toutiao.com/trending/7719146110090821658/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719146110090821658%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%85%88%E8%BF%9B%E5%88%B6%E9%80%A0%E4%B8%9A%E5%90%91%E2%80%9C%E8%9E%8D%E2%80%9D%E5%8F%91%E5%8A%9B%22%7D&rank=&style_id=40132&topic_id=7719146110090821658",
-      "heat": 15101128,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557826+08:00"
-    },
-    {
-      "id": "toutiao_44ec76882864",
-      "platform": "toutiao",
-      "title": "贾跃亭不造车了车主们的车谁来修",
-      "url": "https://www.toutiao.com/trending/7717972688152841782/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717972688152841782%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B4%BE%E8%B7%83%E4%BA%AD%E4%B8%8D%E9%80%A0%E8%BD%A6%E4%BA%86%E8%BD%A6%E4%B8%BB%E4%BB%AC%E7%9A%84%E8%BD%A6%E8%B0%81%E6%9D%A5%E4%BF%AE%22%7D&rank=&style_id=40132&topic_id=7717972688152841782",
-      "heat": 13664066,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557830+08:00"
-    },
-    {
-      "id": "toutiao_2241af8b317d",
-      "platform": "toutiao",
-      "title": "铁路畅行积分31日统一清零？不实",
-      "url": "https://www.toutiao.com/trending/7719110894583778826/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719110894583778826%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%93%81%E8%B7%AF%E7%95%85%E8%A1%8C%E7%A7%AF%E5%88%8631%E6%97%A5%E7%BB%9F%E4%B8%80%E6%B8%85%E9%9B%B6%EF%BC%9F%E4%B8%8D%E5%AE%9E%22%7D&rank=&style_id=40132&topic_id=7719110894583778826",
-      "heat": 12363758,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557834+08:00"
-    },
-    {
-      "id": "douyin_ef317ef2f176",
-      "platform": "douyin",
-      "title": "甘肃会宁救援持续进行中",
-      "url": "https://www.douyin.com/search/甘肃会宁救援持续进行中",
-      "heat": 12089632,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428310+08:00"
-    },
-    {
-      "id": "douyin_5ea9dd8c1e73",
-      "platform": "douyin",
-      "title": "哈尔滨网红大雪人限定回归",
-      "url": "https://www.douyin.com/search/哈尔滨网红大雪人限定回归",
-      "heat": 12007452,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428323+08:00"
-    },
-    {
-      "id": "douyin_345a39cbc37a",
-      "platform": "douyin",
-      "title": "三个维度读懂明年经济工作",
-      "url": "https://www.douyin.com/search/三个维度读懂明年经济工作",
-      "heat": 11679151,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428328+08:00"
-    },
-    {
-      "id": "douyin_daeb096b0af1",
-      "platform": "douyin",
-      "title": "上海本周将迎来初雪",
-      "url": "https://www.douyin.com/search/上海本周将迎来初雪",
-      "heat": 11342664,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428331+08:00"
-    },
-    {
-      "id": "toutiao_ff94018d29a6",
-      "platform": "toutiao",
-      "title": "特朗普送给G20领导人的礼物曝光",
-      "url": "https://www.toutiao.com/trending/7717972688152792630/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717972688152792630%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%BB%99G20%E9%A2%86%E5%AF%BC%E4%BA%BA%E7%9A%84%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89%22%7D&rank=&style_id=40132&topic_id=7717972688152792630",
-      "heat": 11187191,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557838+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980086+08:00"
     },
     {
       "id": "douyin_e718b4e2d9a6",
       "platform": "douyin",
       "title": "一条视频带你回顾2026",
       "url": "https://www.douyin.com/search/一条视频带你回顾2026",
-      "heat": 10549159,
+      "heat": 12099535,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428335+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067178+08:00"
+    },
+    {
+      "id": "douyin_2f1ddac50f17",
+      "platform": "douyin",
+      "title": "我的年度总结是吃好玩好",
+      "url": "https://www.douyin.com/search/我的年度总结是吃好玩好",
+      "heat": 12099486,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067193+08:00"
+    },
+    {
+      "id": "douyin_6899fff4201c",
+      "platform": "douyin",
+      "title": "G20经贸合作应因时而生与时俱进",
+      "url": "https://www.douyin.com/search/G20经贸合作应因时而生与时俱进",
+      "heat": 12029430,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067196+08:00"
+    },
+    {
+      "id": "douyin_1ea5691bf908",
+      "platform": "douyin",
+      "title": "国防部批日本推进新型军国主义",
+      "url": "https://www.douyin.com/search/国防部批日本推进新型军国主义",
+      "heat": 11488972,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067199+08:00"
+    },
+    {
+      "id": "toutiao_d93fd8f41e15",
+      "platform": "toutiao",
+      "title": "高市早苗出席晚宴努力凹造型",
+      "url": "https://www.toutiao.com/trending/7719078466422869547/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719078466422869547%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%87%BA%E5%B8%AD%E6%99%9A%E5%AE%B4%E5%8A%AA%E5%8A%9B%E5%87%B9%E9%80%A0%E5%9E%8B%22%7D&rank=&style_id=40132&topic_id=7719078466422869547",
+      "heat": 11021596,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980089+08:00"
+    },
+    {
+      "id": "douyin_c66923ba7184",
+      "platform": "douyin",
+      "title": "被一口肥嘟嘟鱼火锅香晕了",
+      "url": "https://www.douyin.com/search/被一口肥嘟嘟鱼火锅香晕了",
+      "heat": 10838781,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067203+08:00"
+    },
+    {
+      "id": "douyin_37a754c90b9b",
+      "platform": "douyin",
+      "title": "人类对于奶酪的开发不足1%",
+      "url": "https://www.douyin.com/search/人类对于奶酪的开发不足1%",
+      "heat": 10547151,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067206+08:00"
+    },
+    {
+      "id": "toutiao_10742eaed91c",
+      "platform": "toutiao",
+      "title": "男子自制空调房放羊一觉睡丢107只羊",
+      "url": "https://www.toutiao.com/trending/7719340234047111718/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719340234047111718%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E8%87%AA%E5%88%B6%E7%A9%BA%E8%B0%83%E6%88%BF%E6%94%BE%E7%BE%8A%E4%B8%80%E8%A7%89%E7%9D%A1%E4%B8%A2107%E5%8F%AA%E7%BE%8A%22%7D&rank=&style_id=40132&topic_id=7719340234047111718",
+      "heat": 9972753,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980092+08:00"
+    },
+    {
+      "id": "douyin_9decec4144f7",
+      "platform": "douyin",
+      "title": "湖北宜昌多条高速因大雪管制",
+      "url": "https://www.douyin.com/search/湖北宜昌多条高速因大雪管制",
+      "heat": 9436585,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067209+08:00"
+    },
+    {
+      "id": "douyin_820346c09784",
+      "platform": "douyin",
+      "title": "甘肃会宁5.8级地震为何伤亡较重",
+      "url": "https://www.douyin.com/search/甘肃会宁5.8级地震为何伤亡较重",
+      "heat": 9435879,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067214+08:00"
+    },
+    {
+      "id": "douyin_71d43f568133",
+      "platform": "douyin",
+      "title": "我国多领域重大工程传来好消息",
+      "url": "https://www.douyin.com/search/我国多领域重大工程传来好消息",
+      "heat": 9378616,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067217+08:00"
+    },
+    {
+      "id": "douyin_692e41cc3ded",
+      "platform": "douyin",
+      "title": "上抖音挑战苏翊鸣",
+      "url": "https://www.douyin.com/search/上抖音挑战苏翊鸣",
+      "heat": 9373041,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067220+08:00"
+    },
+    {
+      "id": "douyin_f1944f97f7a5",
+      "platform": "douyin",
+      "title": "新年将至手势舞",
+      "url": "https://www.douyin.com/search/新年将至手势舞",
+      "heat": 9343287,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067223+08:00"
+    },
+    {
+      "id": "douyin_01fd20675269",
+      "platform": "douyin",
+      "title": "11月辟谣榜",
+      "url": "https://www.douyin.com/search/11月辟谣榜",
+      "heat": 9326528,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067226+08:00"
+    },
+    {
+      "id": "douyin_5c9fa6799a42",
+      "platform": "douyin",
+      "title": "复仇者联盟5预售票房近3亿",
+      "url": "https://www.douyin.com/search/复仇者联盟5预售票房近3亿",
+      "heat": 9306208,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067229+08:00"
+    },
+    {
+      "id": "douyin_79534e668e22",
+      "platform": "douyin",
+      "title": "泰国将向外国游客收取旅游入境费",
+      "url": "https://www.douyin.com/search/泰国将向外国游客收取旅游入境费",
+      "heat": 9186083,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067232+08:00"
+    },
+    {
+      "id": "douyin_cffccd265d62",
+      "platform": "douyin",
+      "title": "国防部：美国民众不会为台湾而战",
+      "url": "https://www.douyin.com/search/国防部：美国民众不会为台湾而战",
+      "heat": 9177290,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067235+08:00"
+    },
+    {
+      "id": "douyin_2a439fef1a5c",
+      "platform": "douyin",
+      "title": "旅韩大熊猫睿宝辉宝平安抵达成都",
+      "url": "https://www.douyin.com/search/旅韩大熊猫睿宝辉宝平安抵达成都",
+      "heat": 9163823,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067238+08:00"
+    },
+    {
+      "id": "douyin_2f9a2a312401",
+      "platform": "douyin",
+      "title": "交换武汉雪景神图",
+      "url": "https://www.douyin.com/search/交换武汉雪景神图",
+      "heat": 9156432,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067241+08:00"
+    },
+    {
+      "id": "douyin_8e4ac29c6435",
+      "platform": "douyin",
+      "title": "此刻的生活大结局",
+      "url": "https://www.douyin.com/search/此刻的生活大结局",
+      "heat": 9148395,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067244+08:00"
+    },
+    {
+      "id": "douyin_7f0032049545",
+      "platform": "douyin",
+      "title": "赵心童晋级苏格兰公开赛32强",
+      "url": "https://www.douyin.com/search/赵心童晋级苏格兰公开赛32强",
+      "heat": 9139910,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067248+08:00"
+    },
+    {
+      "id": "douyin_0759f2dce966",
+      "platform": "douyin",
+      "title": "浙BA安吉110:99宁海",
+      "url": "https://www.douyin.com/search/浙BA安吉110:99宁海",
+      "heat": 9126791,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:05.067251+08:00"
     },
     {
       "id": "douyin_362aa8366232",
       "platform": "douyin",
       "title": "武汉暴雪",
       "url": "https://www.douyin.com/search/武汉暴雪",
-      "heat": 10528424,
+      "heat": 9117145,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428339+08:00"
-    },
-    {
-      "id": "toutiao_7a123af721ac",
-      "platform": "toutiao",
-      "title": "王菲发新专辑了",
-      "url": "https://www.toutiao.com/trending/7718536674304786459/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718536674304786459%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E8%8F%B2%E5%8F%91%E6%96%B0%E4%B8%93%E8%BE%91%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7718536674304786459",
-      "heat": 10122589,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557841+08:00"
-    },
-    {
-      "id": "douyin_52e36c62509c",
-      "platform": "douyin",
-      "title": "76人不敌魔术惨遭四连败",
-      "url": "https://www.douyin.com/search/76人不敌魔术惨遭四连败",
-      "heat": 9382401,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428342+08:00"
-    },
-    {
-      "id": "douyin_d1df68335961",
-      "platform": "douyin",
-      "title": "在国外炼金子是什么体验",
-      "url": "https://www.douyin.com/search/在国外炼金子是什么体验",
-      "heat": 9285027,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428348+08:00"
-    },
-    {
-      "id": "toutiao_10e982f2ee87",
-      "platform": "toutiao",
-      "title": "许飞：我身上流着中国人的血",
-      "url": "https://www.toutiao.com/trending/7719155367213449755/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719155367213449755%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AE%B8%E9%A3%9E%EF%BC%9A%E6%88%91%E8%BA%AB%E4%B8%8A%E6%B5%81%E7%9D%80%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E8%A1%80%22%7D&rank=&style_id=40132&topic_id=7719155367213449755",
-      "heat": 9159297,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557845+08:00"
-    },
-    {
-      "id": "douyin_cd7c84290852",
-      "platform": "douyin",
-      "title": "培育和激发内需潜力",
-      "url": "https://www.douyin.com/search/培育和激发内需潜力",
-      "heat": 9140783,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428351+08:00"
-    },
-    {
-      "id": "douyin_aced59979ba1",
-      "platform": "douyin",
-      "title": "星图游戏嘉年华",
-      "url": "https://www.douyin.com/search/星图游戏嘉年华",
-      "heat": 9110850,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428354+08:00"
-    },
-    {
-      "id": "douyin_11f4cd26537f",
-      "platform": "douyin",
-      "title": "财政金融协同促内需",
-      "url": "https://www.douyin.com/search/财政金融协同促内需",
-      "heat": 9094269,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428357+08:00"
-    },
-    {
-      "id": "douyin_9b06af9756f1",
-      "platform": "douyin",
-      "title": "睿宝辉宝启程回国",
-      "url": "https://www.douyin.com/search/睿宝辉宝启程回国",
-      "heat": 8799358,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428361+08:00"
-    },
-    {
-      "id": "douyin_d2003ccaf46b",
-      "platform": "douyin",
-      "title": "网传“铁路畅行积分年底清零”不实",
-      "url": "https://www.douyin.com/search/网传“铁路畅行积分年底清零”不实",
-      "heat": 8762312,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428364+08:00"
-    },
-    {
-      "id": "douyin_2180ccc2c704",
-      "platform": "douyin",
-      "title": "今年年夜饭我将师从村驴",
-      "url": "https://www.douyin.com/search/今年年夜饭我将师从村驴",
-      "heat": 8581731,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428367+08:00"
-    },
-    {
-      "id": "douyin_83d52f159789",
-      "platform": "douyin",
-      "title": "特朗普海湖庄园设G20晚宴",
-      "url": "https://www.douyin.com/search/特朗普海湖庄园设G20晚宴",
-      "heat": 8571402,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428370+08:00"
-    },
-    {
-      "id": "douyin_e214e2cf12e5",
-      "platform": "douyin",
-      "title": "王楚钦发文称全新自己正在路上",
-      "url": "https://www.douyin.com/search/王楚钦发文称全新自己正在路上",
-      "heat": 8535328,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428373+08:00"
-    },
-    {
-      "id": "toutiao_c807c5eae815",
-      "platform": "toutiao",
-      "title": "海湖庄园晚宴有哪些看点",
-      "url": "https://www.toutiao.com/trending/7718616244030721599/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718616244030721599%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E6%99%9A%E5%AE%B4%E6%9C%89%E5%93%AA%E4%BA%9B%E7%9C%8B%E7%82%B9%22%7D&rank=&style_id=40132&topic_id=7718616244030721599",
-      "heat": 8287674,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557849+08:00"
-    },
-    {
-      "id": "douyin_c169d95f2652",
-      "platform": "douyin",
-      "title": "满脑子都是依然请你抱着我",
-      "url": "https://www.douyin.com/search/满脑子都是依然请你抱着我",
-      "heat": 8257901,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428377+08:00"
-    },
-    {
-      "id": "douyin_f46345d880bd",
-      "platform": "douyin",
-      "title": "民航局拟升级充电宝乘机要求",
-      "url": "https://www.douyin.com/search/民航局拟升级充电宝乘机要求",
-      "heat": 8098122,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428380+08:00"
-    },
-    {
-      "id": "douyin_7b6fc6fc4701",
-      "platform": "douyin",
-      "title": "这个冬天和爱的人一起打雪仗",
-      "url": "https://www.douyin.com/search/这个冬天和爱的人一起打雪仗",
-      "heat": 8040201,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428383+08:00"
-    },
-    {
-      "id": "douyin_3f62ba32ec47",
-      "platform": "douyin",
-      "title": "你的颜值封印在哪款发型",
-      "url": "https://www.douyin.com/search/你的颜值封印在哪款发型",
-      "heat": 8008835,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428386+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067254+08:00"
     },
     {
       "id": "douyin_3640e137532d",
       "platform": "douyin",
       "title": "甘肃会宁地震已致62人遇难",
       "url": "https://www.douyin.com/search/甘肃会宁地震已致62人遇难",
-      "heat": 7986439,
+      "heat": 9085111,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428390+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067257+08:00"
     },
     {
-      "id": "douyin_742a86a3d314",
+      "id": "douyin_259f48222f99",
       "platform": "douyin",
-      "title": "我的英伦角色加载中",
-      "url": "https://www.douyin.com/search/我的英伦角色加载中",
-      "heat": 7983843,
+      "title": "剑出鞘恩怨了谁笑",
+      "url": "https://www.douyin.com/search/剑出鞘恩怨了谁笑",
+      "heat": 9083822,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428393+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067276+08:00"
     },
     {
-      "id": "douyin_9411f0f66106",
+      "id": "douyin_a5e5d1e99ccb",
       "platform": "douyin",
-      "title": "老外挑战深圳坐卡车到喀什",
-      "url": "https://www.douyin.com/search/老外挑战深圳坐卡车到喀什",
-      "heat": 7975984,
+      "title": "和平精英刺激杯突围赛第一日",
+      "url": "https://www.douyin.com/search/和平精英刺激杯突围赛第一日",
+      "heat": 9066451,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428396+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067282+08:00"
     },
     {
-      "id": "douyin_44a2345e8f3a",
+      "id": "toutiao_36552af823e1",
+      "platform": "toutiao",
+      "title": "-30℃露天市场商户一站就是一天",
+      "url": "https://www.toutiao.com/trending/7719388171096769075/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719388171096769075%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22-30%E2%84%83%E9%9C%B2%E5%A4%A9%E5%B8%82%E5%9C%BA%E5%95%86%E6%88%B7%E4%B8%80%E7%AB%99%E5%B0%B1%E6%98%AF%E4%B8%80%E5%A4%A9%22%7D&rank=&style_id=40132&topic_id=7719388171096769075",
+      "heat": 9023720,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980096+08:00"
+    },
+    {
+      "id": "douyin_ddf10db58646",
       "platform": "douyin",
-      "title": "金铲铲更新后国服前十定阵阵容",
-      "url": "https://www.douyin.com/search/金铲铲更新后国服前十定阵阵容",
-      "heat": 7940269,
+      "title": "一件暖fufu外套承包整个冬天",
+      "url": "https://www.douyin.com/search/一件暖fufu外套承包整个冬天",
+      "heat": 8997006,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428399+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067286+08:00"
     },
     {
-      "id": "douyin_031022822a94",
+      "id": "douyin_52e36c62509c",
       "platform": "douyin",
-      "title": "又给您添麻烦了",
-      "url": "https://www.douyin.com/search/又给您添麻烦了",
-      "heat": 7916718,
+      "title": "76人不敌魔术惨遭四连败",
+      "url": "https://www.douyin.com/search/76人不敌魔术惨遭四连败",
+      "heat": 8951125,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428402+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067289+08:00"
     },
     {
-      "id": "douyin_2154e1e086ee",
+      "id": "douyin_83d52f159789",
       "platform": "douyin",
-      "title": "许飞发文称我永远爱着这片国土",
-      "url": "https://www.douyin.com/search/许飞发文称我永远爱着这片国土",
-      "heat": 7842851,
+      "title": "特朗普海湖庄园设G20晚宴",
+      "url": "https://www.douyin.com/search/特朗普海湖庄园设G20晚宴",
+      "heat": 8936655,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428405+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067293+08:00"
     },
     {
-      "id": "douyin_749eefd5484b",
+      "id": "douyin_41dbf45fb71a",
       "platform": "douyin",
-      "title": "王楚然午餐肉小姐的快乐已存档",
-      "url": "https://www.douyin.com/search/王楚然午餐肉小姐的快乐已存档",
-      "heat": 7838981,
+      "title": "普京以视频形式出席G20峰会",
+      "url": "https://www.douyin.com/search/普京以视频形式出席G20峰会",
+      "heat": 8728363,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428408+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067296+08:00"
     },
     {
-      "id": "douyin_c85732065ebb",
+      "id": "douyin_9dde87527746",
       "platform": "douyin",
-      "title": "全抖音进入熊出没大分析时代",
-      "url": "https://www.douyin.com/search/全抖音进入熊出没大分析时代",
-      "heat": 7833461,
+      "title": "玉麒麟接手LVG战队",
+      "url": "https://www.douyin.com/search/玉麒麟接手LVG战队",
+      "heat": 8473497,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428411+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067299+08:00"
     },
     {
-      "id": "douyin_e9703ce9fb1f",
+      "id": "douyin_ed7cc9ff6288",
       "platform": "douyin",
-      "title": "CORTIS男子汉cover舞台",
-      "url": "https://www.douyin.com/search/CORTIS男子汉cover舞台",
-      "heat": 7830664,
+      "title": "云初令谢家人全是爱你老己",
+      "url": "https://www.douyin.com/search/云初令谢家人全是爱你老己",
+      "heat": 8392673,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428415+08:00"
+      "fetched_at": "2026-12-16T00:31:05.067302+08:00"
     },
     {
-      "id": "douyin_e753cede31ab",
-      "platform": "douyin",
-      "title": "荒废游乐场里还有一座动物园",
-      "url": "https://www.douyin.com/search/荒废游乐场里还有一座动物园",
-      "heat": 7797620,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:53.428418+08:00"
-    },
-    {
-      "id": "toutiao_1d006cc5bd09",
+      "id": "toutiao_c8321ef3da7b",
       "platform": "toutiao",
-      "title": "GPT6.3复原圆明园",
-      "url": "https://www.toutiao.com/trending/7718331425300955163/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718331425300955163%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22GPT6.3%E5%A4%8D%E5%8E%9F%E5%9C%86%E6%98%8E%E5%9B%AD%22%7D&rank=&style_id=40132&topic_id=7718331425300955163",
-      "heat": 7498998,
+      "title": "新疆塔克拉玛干沙漠下雪了",
+      "url": "https://www.toutiao.com/trending/7718923822783463986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718923822783463986%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E7%96%86%E5%A1%94%E5%85%8B%E6%8B%89%E7%8E%9B%E5%B9%B2%E6%B2%99%E6%BC%A0%E4%B8%8B%E9%9B%AA%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7718923822783463986",
+      "heat": 8164999,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557852+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980099+08:00"
     },
     {
-      "id": "toutiao_ccdc791c5d53",
+      "id": "toutiao_8265217310b5",
       "platform": "toutiao",
-      "title": "C919珠海签大单 最大买家却不是航司",
-      "url": "https://www.toutiao.com/trending/7719173886897573430/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719173886897573430%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22C919%E7%8F%A0%E6%B5%B7%E7%AD%BE%E5%A4%A7%E5%8D%95+%E6%9C%80%E5%A4%A7%E4%B9%B0%E5%AE%B6%E5%8D%B4%E4%B8%8D%E6%98%AF%E8%88%AA%E5%8F%B8%22%7D&rank=&style_id=40132&topic_id=7719173886897573430",
-      "heat": 6785374,
+      "title": "治疗糖尿病有望不打胰岛素",
+      "url": "https://www.toutiao.com/trending/7719488728650760731/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719488728650760731%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B2%BB%E7%96%97%E7%B3%96%E5%B0%BF%E7%97%85%E6%9C%89%E6%9C%9B%E4%B8%8D%E6%89%93%E8%83%B0%E5%B2%9B%E7%B4%A0%22%7D&rank=&style_id=40132&topic_id=7719488728650760731",
+      "heat": 7387997,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557857+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980103+08:00"
     },
     {
-      "id": "toutiao_9ffcb2588c70",
+      "id": "toutiao_2406e4e8a638",
       "platform": "toutiao",
-      "title": "马斯克现身G20欢迎晚宴",
-      "url": "https://www.toutiao.com/trending/7718883353448972331/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718883353448972331%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E6%96%AF%E5%85%8B%E7%8E%B0%E8%BA%ABG20%E6%AC%A2%E8%BF%8E%E6%99%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7718883353448972331",
-      "heat": 6139660,
+      "title": "90岁航母专家辅导重孙作业直言崩溃",
+      "url": "https://www.toutiao.com/trending/7719110656011976746/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719110656011976746%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2290%E5%B2%81%E8%88%AA%E6%AF%8D%E4%B8%93%E5%AE%B6%E8%BE%85%E5%AF%BC%E9%87%8D%E5%AD%99%E4%BD%9C%E4%B8%9A%E7%9B%B4%E8%A8%80%E5%B4%A9%E6%BA%83%22%7D&rank=&style_id=40132&topic_id=7719110656011976746",
+      "heat": 6684936,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557861+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980107+08:00"
     },
     {
-      "id": "toutiao_a3461260b6bb",
+      "id": "toutiao_7ae6c1b23512",
       "platform": "toutiao",
-      "title": "搜救犬在会宁地震废墟发现被困人员",
-      "url": "https://www.toutiao.com/trending/7719060958748115465/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719060958748115465%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%90%9C%E6%95%91%E7%8A%AC%E5%9C%A8%E4%BC%9A%E5%AE%81%E5%9C%B0%E9%9C%87%E5%BA%9F%E5%A2%9F%E5%8F%91%E7%8E%B0%E8%A2%AB%E5%9B%B0%E4%BA%BA%E5%91%98%22%7D&rank=&style_id=40132&topic_id=7719060958748115465",
-      "heat": 5555394,
+      "title": "邵永灵：日本修改核政策突然踩刹车",
+      "url": "https://www.toutiao.com/trending/7719516161406144063/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719516161406144063%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%82%B5%E6%B0%B8%E7%81%B5%EF%BC%9A%E6%97%A5%E6%9C%AC%E4%BF%AE%E6%94%B9%E6%A0%B8%E6%94%BF%E7%AD%96%E7%AA%81%E7%84%B6%E8%B8%A9%E5%88%B9%E8%BD%A6%22%7D&rank=&style_id=40132&topic_id=7719516161406144063",
+      "heat": 6048780,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557865+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980110+08:00"
     },
     {
-      "id": "toutiao_797227c108cc",
+      "id": "toutiao_94cb2c631a93",
       "platform": "toutiao",
-      "title": "黑龙江伊春一单元门被厚霜覆盖",
-      "url": "https://www.toutiao.com/trending/7719331447709925898/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719331447709925898%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%91%E9%BE%99%E6%B1%9F%E4%BC%8A%E6%98%A5%E4%B8%80%E5%8D%95%E5%85%83%E9%97%A8%E8%A2%AB%E5%8E%9A%E9%9C%9C%E8%A6%86%E7%9B%96%22%7D&rank=&style_id=40132&topic_id=7719331447709925898",
-      "heat": 5026728,
+      "title": "在东北连湿巾也变板砖了",
+      "url": "https://www.toutiao.com/trending/7718644788619182116/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%229%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718644788619182116%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9C%A8%E4%B8%9C%E5%8C%97%E8%BF%9E%E6%B9%BF%E5%B7%BE%E4%B9%9F%E5%8F%98%E6%9D%BF%E7%A0%96%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7718644788619182116",
+      "heat": 5473162,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557869+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980113+08:00"
     },
     {
-      "id": "toutiao_459d0d6ab9e8",
+      "id": "toutiao_75422774b1c6",
       "platform": "toutiao",
-      "title": "特朗普给莫迪展示白宫风舞厅",
-      "url": "https://www.toutiao.com/trending/7719070336247480362/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719070336247480362%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E7%BB%99%E8%8E%AB%E8%BF%AA%E5%B1%95%E7%A4%BA%E7%99%BD%E5%AE%AB%E9%A3%8E%E8%88%9E%E5%8E%85%22%7D&rank=&style_id=40132&topic_id=7719070336247480362",
-      "heat": 4548372,
+      "title": "水均益辟谣抛妻弃子、被央视开除",
+      "url": "https://www.toutiao.com/trending/7719439239956087347/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719439239956087347%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B0%B4%E5%9D%87%E7%9B%8A%E8%BE%9F%E8%B0%A3%E6%8A%9B%E5%A6%BB%E5%BC%83%E5%AD%90%E3%80%81%E8%A2%AB%E5%A4%AE%E8%A7%86%E5%BC%80%E9%99%A4%22%7D&rank=&style_id=40132&topic_id=7719439239956087347",
+      "heat": 4952322,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557873+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980117+08:00"
     },
     {
-      "id": "toutiao_baa87c4776ad",
+      "id": "toutiao_e8f59b45e70f",
       "platform": "toutiao",
-      "title": "消防员在地震废墟救出一头牛",
-      "url": "https://www.toutiao.com/trending/7719138666753327643/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719138666753327643%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B6%88%E9%98%B2%E5%91%98%E5%9C%A8%E5%9C%B0%E9%9C%87%E5%BA%9F%E5%A2%9F%E6%95%91%E5%87%BA%E4%B8%80%E5%A4%B4%E7%89%9B%22%7D&rank=&style_id=40132&topic_id=7719138666753327643",
-      "heat": 4115537,
+      "title": "蒋万安：双城好、两岸好",
+      "url": "https://www.toutiao.com/trending/7719492974572405286/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719492974572405286%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%92%8B%E4%B8%87%E5%AE%89%EF%BC%9A%E5%8F%8C%E5%9F%8E%E5%A5%BD%E3%80%81%E4%B8%A4%E5%B2%B8%E5%A5%BD%22%7D&rank=&style_id=40132&topic_id=7719492974572405286",
+      "heat": 4481046,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557876+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980120+08:00"
     },
     {
-      "id": "toutiao_abce3b668833",
+      "id": "toutiao_ae48f9836528",
       "platform": "toutiao",
-      "title": "于立军任全国工商联党组书记",
-      "url": "https://www.toutiao.com/trending/7719154459092156479/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719154459092156479%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%8E%E7%AB%8B%E5%86%9B%E4%BB%BB%E5%85%A8%E5%9B%BD%E5%B7%A5%E5%95%86%E8%81%94%E5%85%9A%E7%BB%84%E4%B9%A6%E8%AE%B0%22%7D&rank=&style_id=40132&topic_id=7719154459092156479",
-      "heat": 3723892,
+      "title": "G20晚宴为何选在这里",
+      "url": "https://www.toutiao.com/trending/7719359182847115302/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719359182847115302%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E6%99%9A%E5%AE%B4%E4%B8%BA%E4%BD%95%E9%80%89%E5%9C%A8%E8%BF%99%E9%87%8C%22%7D&rank=&style_id=40132&topic_id=7719359182847115302",
+      "heat": 4054618,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557880+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980123+08:00"
     },
     {
-      "id": "toutiao_02df9c0250ea",
+      "id": "toutiao_24b158e4aa61",
       "platform": "toutiao",
-      "title": "银川男子向甘肃会宁运送救灾物资",
-      "url": "https://www.toutiao.com/trending/7719097006630994441/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719097006630994441%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%93%B6%E5%B7%9D%E7%94%B7%E5%AD%90%E5%90%91%E7%94%98%E8%82%83%E4%BC%9A%E5%AE%81%E8%BF%90%E9%80%81%E6%95%91%E7%81%BE%E7%89%A9%E8%B5%84%22%7D&rank=&style_id=40132&topic_id=7719097006630994441",
-      "heat": 3369517,
+      "title": "男子自费4万买两头牛赴震区做烩肉",
+      "url": "https://www.toutiao.com/trending/7719355342445888038/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719355342445888038%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E8%87%AA%E8%B4%B94%E4%B8%87%E4%B9%B0%E4%B8%A4%E5%A4%B4%E7%89%9B%E8%B5%B4%E9%9C%87%E5%8C%BA%E5%81%9A%E7%83%A9%E8%82%89%22%7D&rank=&style_id=40132&topic_id=7719355342445888038",
+      "heat": 3668770,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557884+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980126+08:00"
     },
     {
-      "id": "toutiao_e6bac250430b",
+      "id": "toutiao_dbfab14310d5",
       "platform": "toutiao",
-      "title": "苹果将捐款支援甘肃地震灾区",
-      "url": "https://www.toutiao.com/trending/7719216005856199195/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719216005856199195%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B9%E6%9E%9C%E5%B0%86%E6%8D%90%E6%AC%BE%E6%94%AF%E6%8F%B4%E7%94%98%E8%82%83%E5%9C%B0%E9%9C%87%E7%81%BE%E5%8C%BA%22%7D&rank=&style_id=40132&topic_id=7719216005856199195",
-      "heat": 3048865,
+      "title": "年抛焦虑下486亿充电宝市场如何破局",
+      "url": "https://www.toutiao.com/trending/7719472857775869482/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719472857775869482%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B9%B4%E6%8A%9B%E7%84%A6%E8%99%91%E4%B8%8B486%E4%BA%BF%E5%85%85%E7%94%B5%E5%AE%9D%E5%B8%82%E5%9C%BA%E5%A6%82%E4%BD%95%E7%A0%B4%E5%B1%80%22%7D&rank=&style_id=40132&topic_id=7719472857775869482",
+      "heat": 3319641,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557888+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980130+08:00"
     },
     {
-      "id": "toutiao_c6072840bb27",
+      "id": "toutiao_c2127bf7d348",
       "platform": "toutiao",
-      "title": "国产手机少卖4300万部背后",
-      "url": "https://www.toutiao.com/trending/7719193477266804265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719193477266804265%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E4%BA%A7%E6%89%8B%E6%9C%BA%E5%B0%91%E5%8D%964300%E4%B8%87%E9%83%A8%E8%83%8C%E5%90%8E%22%7D&rank=&style_id=40132&topic_id=7719193477266804265",
-      "heat": 2758727,
+      "title": "天准科技实控人徐一华逝世",
+      "url": "https://www.toutiao.com/trending/7719497648025240074/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719497648025240074%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%A9%E5%87%86%E7%A7%91%E6%8A%80%E5%AE%9E%E6%8E%A7%E4%BA%BA%E5%BE%90%E4%B8%80%E5%8D%8E%E9%80%9D%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7719497648025240074",
+      "heat": 3003735,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557892+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980133+08:00"
+    },
+    {
+      "id": "toutiao_f160f016b0af",
+      "platform": "toutiao",
+      "title": "亚美尼亚总理与特朗普拍短视频",
+      "url": "https://www.toutiao.com/trending/7719343629500071990/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719343629500071990%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%9A%E7%BE%8E%E5%B0%BC%E4%BA%9A%E6%80%BB%E7%90%86%E4%B8%8E%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%8D%E7%9F%AD%E8%A7%86%E9%A2%91%22%7D&rank=&style_id=40132&topic_id=7719343629500071990",
+      "heat": 2717892,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980136+08:00"
     },
     {
       "id": "tieba_bafd57193bfc",
       "platform": "tieba",
       "title": "LCK纪录片BLG成大反派",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374753&topic_name=LCK%E7%BA%AA%E5%BD%95%E7%89%87BLG%E6%88%90%E5%A4%A7%E5%8F%8D%E6%B4%BE",
-      "heat": 2662950,
+      "heat": 2547480,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.647996+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878799+08:00"
+    },
+    {
+      "id": "toutiao_69947e0eb6bd",
+      "platform": "toutiao",
+      "title": "于东来称胖东来保洁月薪达到八九千",
+      "url": "https://www.toutiao.com/trending/7719034183368966185/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719034183368966185%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%8E%E4%B8%9C%E6%9D%A5%E7%A7%B0%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BF%9D%E6%B4%81%E6%9C%88%E8%96%AA%E8%BE%BE%E5%88%B0%E5%85%AB%E4%B9%9D%E5%8D%83%22%7D&rank=&style_id=40132&topic_id=7719034183368966185",
+      "heat": 2459250,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:11.980140+08:00"
     },
     {
       "id": "tieba_43eac46f58d5",
       "platform": "tieba",
       "title": "DeepSeekV4.1Flash发布",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
-      "heat": 2569400,
+      "heat": 2282561,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648011+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878817+08:00"
     },
     {
-      "id": "toutiao_9954548b3feb",
+      "id": "toutiao_030adbe1e361",
       "platform": "toutiao",
-      "title": "短剧演员赵早儿离世",
-      "url": "https://www.toutiao.com/trending/7719332550523978249/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719332550523978249%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%9F%AD%E5%89%A7%E6%BC%94%E5%91%98%E8%B5%B5%E6%97%A9%E5%84%BF%E7%A6%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7719332550523978249",
-      "heat": 2496199,
+      "title": "豪车品牌溢价权是如何消失的",
+      "url": "https://www.toutiao.com/trending/7719515393986924086/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719515393986924086%22%2C%22hot_board_impr_id%22%3A%22202612160031115C3C41C482AB08A793C2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%B1%AA%E8%BD%A6%E5%93%81%E7%89%8C%E6%BA%A2%E4%BB%B7%E6%9D%83%E6%98%AF%E5%A6%82%E4%BD%95%E6%B6%88%E5%A4%B1%E7%9A%84%22%7D&rank=&style_id=40132&topic_id=7719515393986924086",
+      "heat": 2225222,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557895+08:00"
-    },
-    {
-      "id": "toutiao_48ae76f086bd",
-      "platform": "toutiao",
-      "title": "1.5万印度精英被美退货薪资腰斩",
-      "url": "https://www.toutiao.com/trending/7719295018292219419/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719295018292219419%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%221.5%E4%B8%87%E5%8D%B0%E5%BA%A6%E7%B2%BE%E8%8B%B1%E8%A2%AB%E7%BE%8E%E9%80%80%E8%B4%A7%E8%96%AA%E8%B5%84%E8%85%B0%E6%96%A9%22%7D&rank=&style_id=40132&topic_id=7719295018292219419",
-      "heat": 2258654,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557899+08:00"
+      "fetched_at": "2026-12-16T00:31:11.980143+08:00"
     },
     {
       "id": "tieba_a576328ce38d",
       "platform": "tieba",
       "title": "吧友接力破译亡友字谜",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374776&topic_name=%E5%90%A7%E5%8F%8B%E6%8E%A5%E5%8A%9B%E7%A0%B4%E8%AF%91%E4%BA%A1%E5%8F%8B%E5%AD%97%E8%B0%9C",
-      "heat": 2045344,
+      "heat": 2104284,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648016+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878821+08:00"
     },
     {
-      "id": "toutiao_f4f1547c1329",
-      "platform": "toutiao",
-      "title": "库里三分14中8空揽40分 勇士惜败灰熊",
-      "url": "https://www.toutiao.com/trending/7719374571719101994/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719374571719101994%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BA%93%E9%87%8C%E4%B8%89%E5%88%8614%E4%B8%AD8%E7%A9%BA%E6%8F%BD40%E5%88%86+%E5%8B%87%E5%A3%AB%E6%83%9C%E8%B4%A5%E7%81%B0%E7%86%8A%22%7D&rank=&style_id=40132&topic_id=7719374571719101994",
-      "heat": 2043715,
+      "id": "tieba_d4a841d4098b",
+      "platform": "tieba",
+      "title": "贴吧已全面实现人来鱼往",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374809&topic_name=%E8%B4%B4%E5%90%A7%E5%B7%B2%E5%85%A8%E9%9D%A2%E5%AE%9E%E7%8E%B0%E4%BA%BA%E6%9D%A5%E9%B1%BC%E5%BE%80",
+      "heat": 1579662,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557903+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878824+08:00"
     },
     {
-      "id": "toutiao_b25ec647f4ed",
-      "platform": "toutiao",
-      "title": "纯电车不受消费税新政影响",
-      "url": "https://www.toutiao.com/trending/7719150128804167730/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719150128804167730%22%2C%22hot_board_impr_id%22%3A%22202612151254588F6A9FF68707E932AED6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%AF%E7%94%B5%E8%BD%A6%E4%B8%8D%E5%8F%97%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E6%94%BF%E5%BD%B1%E5%93%8D%22%7D&rank=&style_id=40132&topic_id=7719150128804167730",
-      "heat": 1849230,
+      "id": "tieba_2b39364ac219",
+      "platform": "tieba",
+      "title": "猎鹰挖角FaZe核心",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374784&topic_name=%E7%8C%8E%E9%B9%B0%E6%8C%96%E8%A7%92FaZe%E6%A0%B8%E5%BF%83",
+      "heat": 1319032,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:58.557907+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878827+08:00"
     },
     {
       "id": "tieba_df0c3b335072",
       "platform": "tieba",
       "title": "DS更新吧友玩出新花样",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374763&topic_name=DS%E6%9B%B4%E6%96%B0%E5%90%A7%E5%8F%8B%E7%8E%A9%E5%87%BA%E6%96%B0%E8%8A%B1%E6%A0%B7",
-      "heat": 1502226,
+      "heat": 1134600,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648020+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878830+08:00"
     },
     {
       "id": "tieba_d06deb02f202",
       "platform": "tieba",
       "title": "A吧和大肥鱼的二创宇宙还在加码",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374695&topic_name=A%E5%90%A7%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9A%84%E4%BA%8C%E5%88%9B%E5%AE%87%E5%AE%99%E8%BF%98%E5%9C%A8%E5%8A%A0%E7%A0%81",
-      "heat": 1393912,
+      "heat": 821328,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648024+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878833+08:00"
+    },
+    {
+      "id": "weibo_c615d79b8564",
+      "platform": "weibo",
+      "title": "高市早苗G20尴尬之行",
+      "url": "https://s.weibo.com/weibo?q=高市早苗G20尴尬之行",
+      "heat": 806834,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050139+08:00"
+    },
+    {
+      "id": "weibo_61625988986c",
+      "platform": "weibo",
+      "title": "新国标充电宝卖到400元",
+      "url": "https://s.weibo.com/weibo?q=新国标充电宝卖到400元",
+      "heat": 790596,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050155+08:00"
+    },
+    {
+      "id": "weibo_af2e8cff69f8",
+      "platform": "weibo",
+      "title": "中国农产品进口的G20朋友圈",
+      "url": "https://s.weibo.com/weibo?q=中国农产品进口的G20朋友圈",
+      "heat": 774950,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050158+08:00"
+    },
+    {
+      "id": "weibo_22becc420437",
+      "platform": "weibo",
+      "title": "闲鱼服务代办可以办哪些事",
+      "url": "https://s.weibo.com/weibo?q=闲鱼服务代办可以办哪些事",
+      "heat": 769754,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050162+08:00"
+    },
+    {
+      "id": "weibo_682d164b4a9c",
+      "platform": "weibo",
+      "title": "野猫回应打假赛",
+      "url": "https://s.weibo.com/weibo?q=野猫回应打假赛",
+      "heat": 766701,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050164+08:00"
+    },
+    {
+      "id": "weibo_e5b45f2ce028",
+      "platform": "weibo",
+      "title": "AI或让癌症3年内迎来突破",
+      "url": "https://s.weibo.com/weibo?q=AI或让癌症3年内迎来突破",
+      "heat": 749325,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050167+08:00"
+    },
+    {
+      "id": "weibo_030e4a0e1e12",
+      "platform": "weibo",
+      "title": "suk直播ob白小纯抽靶",
+      "url": "https://s.weibo.com/weibo?q=suk直播ob白小纯抽靶",
+      "heat": 722680,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050170+08:00"
+    },
+    {
+      "id": "weibo_736d5bd728f1",
+      "platform": "weibo",
+      "title": "轻享秋冬好食光",
+      "url": "https://s.weibo.com/weibo?q=轻享秋冬好食光",
+      "heat": 706975,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050172+08:00"
+    },
+    {
+      "id": "weibo_6da870324225",
+      "platform": "weibo",
+      "title": "复联5口碑堪比黑暗骑士",
+      "url": "https://s.weibo.com/weibo?q=复联5口碑堪比黑暗骑士",
+      "heat": 704203,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050175+08:00"
+    },
+    {
+      "id": "weibo_7831fce4122d",
+      "platform": "weibo",
+      "title": "穿羽绒服两层比穿多层更暖",
+      "url": "https://s.weibo.com/weibo?q=穿羽绒服两层比穿多层更暖",
+      "heat": 694884,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050177+08:00"
+    },
+    {
+      "id": "weibo_bd7686c6d620",
+      "platform": "weibo",
+      "title": "G20",
+      "url": "https://s.weibo.com/weibo?q=G20",
+      "heat": 649741,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050183+08:00"
+    },
+    {
+      "id": "weibo_aa2ad846241f",
+      "platform": "weibo",
+      "title": "娜然不和宾客握手霍启山头都大了",
+      "url": "https://s.weibo.com/weibo?q=娜然不和宾客握手霍启山头都大了",
+      "heat": 632759,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050185+08:00"
+    },
+    {
+      "id": "weibo_0f1df05f3e34",
+      "platform": "weibo",
+      "title": "井柏然没有否认有老婆",
+      "url": "https://s.weibo.com/weibo?q=井柏然没有否认有老婆",
+      "heat": 620021,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050188+08:00"
+    },
+    {
+      "id": "weibo_12d06ee2ca88",
+      "platform": "weibo",
+      "title": "贾冰对金晨的称呼",
+      "url": "https://s.weibo.com/weibo?q=贾冰对金晨的称呼",
+      "heat": 609854,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050190+08:00"
     },
     {
       "id": "tieba_97ada57417de",
       "platform": "tieba",
       "title": "曝Knight登上央视跨年晚会",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374621&topic_name=%E6%9B%9DKnight%E7%99%BB%E4%B8%8A%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A",
-      "heat": 1125048,
+      "heat": 603592,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648031+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878838+08:00"
     },
     {
-      "id": "weibo_0ed054df1c71",
-      "platform": "weibo",
-      "title": "特朗普送的东道主礼物曝光",
-      "url": "https://s.weibo.com/weibo?q=特朗普送的东道主礼物曝光",
-      "heat": 1120286,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881387+08:00"
-    },
-    {
-      "id": "ithome_rss_92055a99a0a5",
+      "id": "ithome_rss_ad7f6c1cff81",
       "platform": "ithome_rss",
-      "title": "开发者重写《CS2》游戏底层机制，单卡最高跑出 945000 FPS",
-      "url": "https://www.ithome.com/1/041/915.htm",
-      "heat": 945000,
+      "title": "九州风神推出 CH170 PLUS UES 机箱：双侧板快拆设计，349 元",
+      "url": "https://www.ithome.com/1/042/473.htm",
+      "heat": 600006,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193920+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643124+08:00"
     },
     {
       "id": "tieba_de597b2d2050",
       "platform": "tieba",
       "title": "GPT-6.3 Astra杀疯了",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374681&topic_name=GPT-6.3%20Astra%E6%9D%80%E7%96%AF%E4%BA%86",
-      "heat": 937687,
+      "heat": 589386,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648036+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878843+08:00"
     },
     {
-      "id": "weibo_d2b69bfc1de8",
+      "id": "weibo_6c0b5e0d2fef",
       "platform": "weibo",
-      "title": "中美元首海湖庄园再相聚",
-      "url": "https://s.weibo.com/weibo?q=中美元首海湖庄园再相聚",
-      "heat": 814082,
+      "title": "景甜真是跟谁同框都不输",
+      "url": "https://s.weibo.com/weibo?q=景甜真是跟谁同框都不输",
+      "heat": 446967,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881400+08:00"
+      "fetched_at": "2026-12-16T00:31:09.050193+08:00"
     },
     {
       "id": "tieba_39fb44689756",
       "platform": "tieba",
       "title": "cs老将揽责不退役",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374686&topic_name=cs%E8%80%81%E5%B0%86%E6%8F%BD%E8%B4%A3%E4%B8%8D%E9%80%80%E5%BD%B9",
-      "heat": 689920,
+      "heat": 435760,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648039+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878845+08:00"
     },
     {
-      "id": "weibo_6e212a576842",
-      "platform": "weibo",
-      "title": "中央经济工作会议权威解读",
-      "url": "https://s.weibo.com/weibo?q=中央经济工作会议权威解读",
-      "heat": 659911,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881404+08:00"
-    },
-    {
-      "id": "weibo_264e3af6dc97",
-      "platform": "weibo",
-      "title": "苹果国行Siri变跑马灯",
-      "url": "https://s.weibo.com/weibo?q=苹果国行Siri变跑马灯",
-      "heat": 654008,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881407+08:00"
+      "id": "ithome_rss_ad26c6b10fe6",
+      "platform": "ithome_rss",
+      "title": "宇树科技拟使用不超 35 亿元闲置募集资金进行现金管理，可在 12 个月内循环滚动使用",
+      "url": "https://www.ithome.com/1/042/468.htm",
+      "heat": 420171,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.643149+08:00"
     },
     {
       "id": "tieba_601ed68bdba7",
       "platform": "tieba",
       "title": "贝爷承认荒野求生有剧本",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374622&topic_name=%E8%B4%9D%E7%88%B7%E6%89%BF%E8%AE%A4%E8%8D%92%E9%87%8E%E6%B1%82%E7%94%9F%E6%9C%89%E5%89%A7%E6%9C%AC",
-      "heat": 646632,
+      "heat": 356820,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648042+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878848+08:00"
     },
     {
-      "id": "weibo_2fccf94f79ba",
+      "id": "weibo_ee076289ef9e",
       "platform": "weibo",
-      "title": "武汉雪的深度",
-      "url": "https://s.weibo.com/weibo?q=武汉雪的深度",
-      "heat": 629516,
+      "title": "白小纯沉默连麦青稚",
+      "url": "https://s.weibo.com/weibo?q=白小纯沉默连麦青稚",
+      "heat": 312148,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881410+08:00"
+      "fetched_at": "2026-12-16T00:31:09.050195+08:00"
     },
     {
-      "id": "weibo_2314c9f4c147",
+      "id": "weibo_cc4bf1f91151",
       "platform": "weibo",
-      "title": "特朗普亲自安排G20领导人晚宴座次",
-      "url": "https://s.weibo.com/weibo?q=特朗普亲自安排G20领导人晚宴座次",
-      "heat": 618907,
+      "title": "大帅 狂魔哥旗下主播",
+      "url": "https://s.weibo.com/weibo?q=大帅 狂魔哥旗下主播",
+      "heat": 286185,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881414+08:00"
+      "fetched_at": "2026-12-16T00:31:09.050199+08:00"
     },
     {
-      "id": "weibo_a8087fe355f6",
+      "id": "weibo_6dd0fe405757",
       "platform": "weibo",
-      "title": "三生三世知否知否哪个更爆",
-      "url": "https://s.weibo.com/weibo?q=三生三世知否知否哪个更爆",
-      "heat": 604199,
+      "title": "孟美岐这五年的代价是什么",
+      "url": "https://s.weibo.com/weibo?q=孟美岐这五年的代价是什么",
+      "heat": 272734,
       "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881416+08:00"
+      "fetched_at": "2026-12-16T00:31:09.050201+08:00"
+    },
+    {
+      "id": "weibo_8d296921b157",
+      "platform": "weibo",
+      "title": "体坛谁架枪",
+      "url": "https://s.weibo.com/weibo?q=体坛谁架枪",
+      "heat": 257697,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050203+08:00"
+    },
+    {
+      "id": "tieba_8c2ff93b13d0",
+      "platform": "tieba",
+      "title": "吧友奔赴贴吧周年庆现场",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374795&topic_name=%E5%90%A7%E5%8F%8B%E5%A5%94%E8%B5%B4%E8%B4%B4%E5%90%A7%E5%91%A8%E5%B9%B4%E5%BA%86%E7%8E%B0%E5%9C%BA",
+      "heat": 255690,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878850+08:00"
+    },
+    {
+      "id": "weibo_3d49ee65b74d",
+      "platform": "weibo",
+      "title": "为什么精子能在女性体内活那么久",
+      "url": "https://s.weibo.com/weibo?q=为什么精子能在女性体内活那么久",
+      "heat": 240457,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050206+08:00"
+    },
+    {
+      "id": "weibo_d80d2e550566",
+      "platform": "weibo",
+      "title": "黄景瑜王楚然 京洛再无佳人",
+      "url": "https://s.weibo.com/weibo?q=黄景瑜王楚然 京洛再无佳人",
+      "heat": 231312,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050208+08:00"
+    },
+    {
+      "id": "weibo_1aa856c87ae8",
+      "platform": "weibo",
+      "title": "突然理解为什么有人学东西快了",
+      "url": "https://s.weibo.com/weibo?q=突然理解为什么有人学东西快了",
+      "heat": 230780,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050211+08:00"
+    },
+    {
+      "id": "weibo_192a4b0fc45e",
+      "platform": "weibo",
+      "title": "陈意礼被骗1700万",
+      "url": "https://s.weibo.com/weibo?q=陈意礼被骗1700万",
+      "heat": 227414,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050213+08:00"
+    },
+    {
+      "id": "weibo_ebe21340f767",
+      "platform": "weibo",
+      "title": "养猪博主暖阳阳被扒猪疑被吃掉",
+      "url": "https://s.weibo.com/weibo?q=养猪博主暖阳阳被扒猪疑被吃掉",
+      "heat": 226845,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050216+08:00"
+    },
+    {
+      "id": "weibo_2f42fb294364",
+      "platform": "weibo",
+      "title": "特斯拉员工工作10年的奖励",
+      "url": "https://s.weibo.com/weibo?q=特斯拉员工工作10年的奖励",
+      "heat": 216708,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050218+08:00"
+    },
+    {
+      "id": "weibo_cb988cd07f41",
+      "platform": "weibo",
+      "title": "G20合影梅拉尼娅站错位被提醒",
+      "url": "https://s.weibo.com/weibo?q=G20合影梅拉尼娅站错位被提醒",
+      "heat": 209104,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050221+08:00"
+    },
+    {
+      "id": "weibo_06c9285672c8",
+      "platform": "weibo",
+      "title": "刺激杯排名",
+      "url": "https://s.weibo.com/weibo?q=刺激杯排名",
+      "heat": 203565,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050223+08:00"
+    },
+    {
+      "id": "weibo_259a95f49dfb",
+      "platform": "weibo",
+      "title": "体坛 烧心",
+      "url": "https://s.weibo.com/weibo?q=体坛 烧心",
+      "heat": 200706,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050225+08:00"
+    },
+    {
+      "id": "weibo_1399094684a1",
+      "platform": "weibo",
+      "title": "暖阳阳回应猪被吃掉传言",
+      "url": "https://s.weibo.com/weibo?q=暖阳阳回应猪被吃掉传言",
+      "heat": 199342,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:09.050228+08:00"
     },
     {
       "id": "tieba_1895816e0a07",
       "platform": "tieba",
       "title": "白银之城创作大赛",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374361&topic_name=%E7%99%BD%E9%93%B6%E4%B9%8B%E5%9F%8E%E5%88%9B%E4%BD%9C%E5%A4%A7%E8%B5%9B",
-      "heat": 599960,
+      "heat": 184093,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648045+08:00"
-    },
-    {
-      "id": "weibo_2c4d0681289b",
-      "platform": "weibo",
-      "title": "王菲新专在听人数",
-      "url": "https://s.weibo.com/weibo?q=王菲新专在听人数",
-      "heat": 577046,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881419+08:00"
-    },
-    {
-      "id": "weibo_ad8c3030351e",
-      "platform": "weibo",
-      "title": "1.3万件中央救灾物资运抵灾区",
-      "url": "https://s.weibo.com/weibo?q=1.3万件中央救灾物资运抵灾区",
-      "heat": 562603,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881422+08:00"
-    },
-    {
-      "id": "weibo_49baa5913af7",
-      "platform": "weibo",
-      "title": "特朗普夫妇在下车处热情迎接",
-      "url": "https://s.weibo.com/weibo?q=特朗普夫妇在下车处热情迎接",
-      "heat": 542828,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881425+08:00"
-    },
-    {
-      "id": "weibo_df97a60d9125",
-      "platform": "weibo",
-      "title": "现发5 王楚然金晨",
-      "url": "https://s.weibo.com/weibo?q=现发5 王楚然金晨",
-      "heat": 507616,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881432+08:00"
-    },
-    {
-      "id": "weibo_4a88ad96ceff",
-      "platform": "weibo",
-      "title": "供出两硕士一博士的母亲遇害案开庭",
-      "url": "https://s.weibo.com/weibo?q=供出两硕士一博士的母亲遇害案开庭",
-      "heat": 493084,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881435+08:00"
-    },
-    {
-      "id": "weibo_2b79692613ea",
-      "platform": "weibo",
-      "title": "王菲发布新专辑",
-      "url": "https://s.weibo.com/weibo?q=王菲发布新专辑",
-      "heat": 480942,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881438+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878853+08:00"
     },
     {
       "id": "tieba_41a4b199a20a",
       "platform": "tieba",
       "title": "吧友堆的雪人上央视了",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374327&topic_name=%E5%90%A7%E5%8F%8B%E5%A0%86%E7%9A%84%E9%9B%AA%E4%BA%BA%E4%B8%8A%E5%A4%AE%E8%A7%86%E4%BA%86",
-      "heat": 449768,
+      "heat": 151120,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648047+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878855+08:00"
     },
     {
-      "id": "weibo_8af3b4f8db9c",
-      "platform": "weibo",
-      "title": "恋与深空",
-      "url": "https://s.weibo.com/weibo?q=恋与深空",
-      "heat": 443690,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881440+08:00"
-    },
-    {
-      "id": "tieba_38055b93394d",
-      "platform": "tieba",
-      "title": "龙华吧老哥集体回忆打工生涯",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374588&topic_name=%E9%BE%99%E5%8D%8E%E5%90%A7%E8%80%81%E5%93%A5%E9%9B%86%E4%BD%93%E5%9B%9E%E5%BF%86%E6%89%93%E5%B7%A5%E7%94%9F%E6%B6%AF",
-      "heat": 355086,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648050+08:00"
-    },
-    {
-      "id": "weibo_e73b42537788",
-      "platform": "weibo",
-      "title": "吴彤拿病危通知单后暂停工作",
-      "url": "https://s.weibo.com/weibo?q=吴彤拿病危通知单后暂停工作",
-      "heat": 326453,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881443+08:00"
-    },
-    {
-      "id": "weibo_eaac2172b824",
-      "platform": "weibo",
-      "title": "巴菲特遗嘱曝光",
-      "url": "https://s.weibo.com/weibo?q=巴菲特遗嘱曝光",
-      "heat": 324810,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881446+08:00"
-    },
-    {
-      "id": "weibo_7d798e3acedb",
-      "platform": "weibo",
-      "title": "央媒五问师生互扇耳光事件",
-      "url": "https://s.weibo.com/weibo?q=央媒五问师生互扇耳光事件",
-      "heat": 321528,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881449+08:00"
-    },
-    {
-      "id": "weibo_f9530fea4539",
-      "platform": "weibo",
-      "title": "陈晓新剧重回疯批赛道",
-      "url": "https://s.weibo.com/weibo?q=陈晓新剧重回疯批赛道",
-      "heat": 319963,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881451+08:00"
-    },
-    {
-      "id": "weibo_49bd30eb30ad",
-      "platform": "weibo",
-      "title": "谁来为身心透支的班主任兜底",
-      "url": "https://s.weibo.com/weibo?q=谁来为身心透支的班主任兜底",
-      "heat": 316055,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881454+08:00"
-    },
-    {
-      "id": "weibo_b188048334ac",
-      "platform": "weibo",
-      "title": "因嫖资遇害单亲妈妈已准备好养老",
-      "url": "https://s.weibo.com/weibo?q=因嫖资遇害单亲妈妈已准备好养老",
-      "heat": 314293,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881457+08:00"
-    },
-    {
-      "id": "weibo_a36fdc1ef3cd",
-      "platform": "weibo",
-      "title": "女子因嫖资被害求救电话打给另一嫖客",
-      "url": "https://s.weibo.com/weibo?q=女子因嫖资被害求救电话打给另一嫖客",
-      "heat": 312179,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881460+08:00"
-    },
-    {
-      "id": "weibo_d17903fb620c",
-      "platform": "weibo",
-      "title": "郭晶晶儿子神似霍英东",
-      "url": "https://s.weibo.com/weibo?q=郭晶晶儿子神似霍英东",
-      "heat": 309651,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881463+08:00"
-    },
-    {
-      "id": "weibo_b98e596de4d0",
-      "platform": "weibo",
-      "title": "男护工杀53岁女子前已写好遗书",
-      "url": "https://s.weibo.com/weibo?q=男护工杀53岁女子前已写好遗书",
-      "heat": 304317,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881466+08:00"
-    },
-    {
-      "id": "weibo_3731a28fa055",
-      "platform": "weibo",
-      "title": "76人18胜9负净胜分负28",
-      "url": "https://s.weibo.com/weibo?q=76人18胜9负净胜分负28",
-      "heat": 288761,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881469+08:00"
-    },
-    {
-      "id": "weibo_da155cdb3c3d",
-      "platform": "weibo",
-      "title": "AG凌柒青稚自拍",
-      "url": "https://s.weibo.com/weibo?q=AG凌柒青稚自拍",
-      "heat": 282269,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881472+08:00"
-    },
-    {
-      "id": "tieba_4112c9fc1d4c",
-      "platform": "tieba",
-      "title": "gpt 6.3隐藏玩法大赏",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374684&topic_name=gpt%206.3%E9%9A%90%E8%97%8F%E7%8E%A9%E6%B3%95%E5%A4%A7%E8%B5%8F",
-      "heat": 259607,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648054+08:00"
-    },
-    {
-      "id": "weibo_ee85991a9626",
-      "platform": "weibo",
-      "title": "老人称饿肚子求女生给买80元膏蟹粥",
-      "url": "https://s.weibo.com/weibo?q=老人称饿肚子求女生给买80元膏蟹粥",
-      "heat": 251899,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881475+08:00"
-    },
-    {
-      "id": "weibo_78b84b7efb10",
-      "platform": "weibo",
-      "title": "朱玲玲社交能力太强了",
-      "url": "https://s.weibo.com/weibo?q=朱玲玲社交能力太强了",
-      "heat": 236424,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881479+08:00"
-    },
-    {
-      "id": "weibo_8420b58c03f2",
-      "platform": "weibo",
-      "title": "云初令3天断更",
-      "url": "https://s.weibo.com/weibo?q=云初令3天断更",
-      "heat": 235005,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881482+08:00"
-    },
-    {
-      "id": "weibo_6fad31652a2b",
-      "platform": "weibo",
-      "title": "甘肃会宁地震救援一线",
-      "url": "https://s.weibo.com/weibo?q=甘肃会宁地震救援一线",
-      "heat": 234124,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:54:55.881485+08:00"
-    },
-    {
-      "id": "tieba_0c65fd0c317b",
-      "platform": "tieba",
-      "title": "周年庆A吧和大肥鱼上演宿敌文学",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374589&topic_name=%E5%91%A8%E5%B9%B4%E5%BA%86A%E5%90%A7%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E4%B8%8A%E6%BC%94%E5%AE%BF%E6%95%8C%E6%96%87%E5%AD%A6",
-      "heat": 189552,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648057+08:00"
-    },
-    {
-      "id": "tieba_d7362391c628",
-      "platform": "tieba",
-      "title": "抗吧锐评男明星颜值",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374388&topic_name=%E6%8A%97%E5%90%A7%E9%94%90%E8%AF%84%E7%94%B7%E6%98%8E%E6%98%9F%E9%A2%9C%E5%80%BC",
-      "heat": 159270,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648060+08:00"
-    },
-    {
-      "id": "tieba_35b23d8c700f",
-      "platform": "tieba",
-      "title": "四级翻译月老给吧友气笑了",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374442&topic_name=%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91%E6%9C%88%E8%80%81%E7%BB%99%E5%90%A7%E5%8F%8B%E6%B0%94%E7%AC%91%E4%BA%86",
-      "heat": 146818,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648063+08:00"
-    },
-    {
-      "id": "tieba_694d177b1b55",
-      "platform": "tieba",
-      "title": "周年庆盘点我的贴吧生涯",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374103&topic_name=%E5%91%A8%E5%B9%B4%E5%BA%86%E7%9B%98%E7%82%B9%E6%88%91%E7%9A%84%E8%B4%B4%E5%90%A7%E7%94%9F%E6%B6%AF",
-      "heat": 127894,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648066+08:00"
+      "id": "sspai_b16b106297b1",
+      "platform": "sspai",
+      "title": "社区速递 170｜雅西卡旁轴相机、米奇胶卷抱枕毯与入冬宅家好物",
+      "url": "https://sspai.com/post/120727",
+      "heat": 120727,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:53.094219+08:00"
     },
     {
       "id": "sspai_4d09a368dc9a",
@@ -994,7 +976,7 @@
       "url": "https://sspai.com/post/120675",
       "heat": 120675,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524828+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094288+08:00"
     },
     {
       "id": "sspai_dad0f2de2d14",
@@ -1003,7 +985,7 @@
       "url": "https://sspai.com/post/120661",
       "heat": 120661,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524836+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094296+08:00"
     },
     {
       "id": "sspai_b79bdeba2863",
@@ -1012,34 +994,16 @@
       "url": "https://sspai.com/post/120610",
       "heat": 120610,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524844+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094304+08:00"
     },
     {
-      "id": "sspai_a292218e66fd",
+      "id": "sspai_46b546e9a155",
       "platform": "sspai",
-      "title": "本周看什么 | 最近值得一看的 11 部作品",
-      "url": "https://sspai.com/post/120420",
-      "heat": 120420,
+      "title": "具透 | 国行 Apple 智能、iPhone Duo 面部解锁…… iOS 27.3 值得关注的新特性",
+      "url": "https://sspai.com/post/120587",
+      "heat": 120587,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524876+08:00"
-    },
-    {
-      "id": "sspai_f9e78dd7f2b7",
-      "platform": "sspai",
-      "title": "2026 全球主流 AI 大模型实测盘点",
-      "url": "https://sspai.com/post/120297",
-      "heat": 120297,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524869+08:00"
-    },
-    {
-      "id": "tieba_47d75d10704b",
-      "platform": "tieba",
-      "title": "瓶子君因被开盒造谣报警",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374389&topic_name=%E7%93%B6%E5%AD%90%E5%90%9B%E5%9B%A0%E8%A2%AB%E5%BC%80%E7%9B%92%E9%80%A0%E8%B0%A3%E6%8A%A5%E8%AD%A6",
-      "heat": 119748,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648069+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094239+08:00"
     },
     {
       "id": "sspai_24a738199903",
@@ -1048,7 +1012,7 @@
       "url": "https://sspai.com/post/118404",
       "heat": 118404,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524802+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094254+08:00"
     },
     {
       "id": "sspai_d8b25a06e008",
@@ -1057,151 +1021,430 @@
       "url": "https://sspai.com/post/118271",
       "heat": 118271,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524857+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094315+08:00"
+    },
+    {
+      "id": "tieba_38055b93394d",
+      "platform": "tieba",
+      "title": "龙华吧老哥集体回忆打工生涯",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374588&topic_name=%E9%BE%99%E5%8D%8E%E5%90%A7%E8%80%81%E5%93%A5%E9%9B%86%E4%BD%93%E5%9B%9E%E5%BF%86%E6%89%93%E5%B7%A5%E7%94%9F%E6%B6%AF",
+      "heat": 110760,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878858+08:00"
+    },
+    {
+      "id": "tieba_4112c9fc1d4c",
+      "platform": "tieba",
+      "title": "gpt 6.3隐藏玩法大赏",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374684&topic_name=gpt%206.3%E9%9A%90%E8%97%8F%E7%8E%A9%E6%B3%95%E5%A4%A7%E8%B5%8F",
+      "heat": 95004,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878861+08:00"
+    },
+    {
+      "id": "tieba_0c65fd0c317b",
+      "platform": "tieba",
+      "title": "周年庆A吧和大肥鱼上演宿敌文学",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374589&topic_name=%E5%91%A8%E5%B9%B4%E5%BA%86A%E5%90%A7%E5%92%8C%E5%A4%A7%E8%82%A5%E9%B1%BC%E4%B8%8A%E6%BC%94%E5%AE%BF%E6%95%8C%E6%96%87%E5%AD%A6",
+      "heat": 84019,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878863+08:00"
+    },
+    {
+      "id": "tieba_d7362391c628",
+      "platform": "tieba",
+      "title": "抗吧锐评男明星颜值",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374388&topic_name=%E6%8A%97%E5%90%A7%E9%94%90%E8%AF%84%E7%94%B7%E6%98%8E%E6%98%9F%E9%A2%9C%E5%80%BC",
+      "heat": 79284,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878866+08:00"
+    },
+    {
+      "id": "tieba_35b23d8c700f",
+      "platform": "tieba",
+      "title": "四级翻译月老给吧友气笑了",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374442&topic_name=%E5%9B%9B%E7%BA%A7%E7%BF%BB%E8%AF%91%E6%9C%88%E8%80%81%E7%BB%99%E5%90%A7%E5%8F%8B%E6%B0%94%E7%AC%91%E4%BA%86",
+      "heat": 62227,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878869+08:00"
+    },
+    {
+      "id": "tieba_694d177b1b55",
+      "platform": "tieba",
+      "title": "周年庆盘点我的贴吧生涯",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374103&topic_name=%E5%91%A8%E5%B9%B4%E5%BA%86%E7%9B%98%E7%82%B9%E6%88%91%E7%9A%84%E8%B4%B4%E5%90%A7%E7%94%9F%E6%B6%AF",
+      "heat": 51140,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878871+08:00"
+    },
+    {
+      "id": "tieba_47d75d10704b",
+      "platform": "tieba",
+      "title": "瓶子君因被开盒造谣报警",
+      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374389&topic_name=%E7%93%B6%E5%AD%90%E5%90%9B%E5%9B%A0%E8%A2%AB%E5%BC%80%E7%9B%92%E9%80%A0%E8%B0%A3%E6%8A%A5%E8%AD%A6",
+      "heat": 39744,
+      "category": "news",
+      "fetched_at": "2026-12-16T00:31:14.878874+08:00"
     },
     {
       "id": "tieba_cab785ff76d0",
       "platform": "tieba",
       "title": "我眼中的影之刃零",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374307&topic_name=%E6%88%91%E7%9C%BC%E4%B8%AD%E7%9A%84%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6",
-      "heat": 95711,
+      "heat": 37408,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648072+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878877+08:00"
     },
     {
       "id": "tieba_b56ae331a8e3",
       "platform": "tieba",
       "title": "人民日报新媒体专访Bin哥",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374351&topic_name=%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%E6%96%B0%E5%AA%92%E4%BD%93%E4%B8%93%E8%AE%BFBin%E5%93%A5",
-      "heat": 83630,
+      "heat": 29421,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648074+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878881+08:00"
     },
     {
       "id": "tieba_62bffa2d22f5",
       "platform": "tieba",
       "title": "大肥鱼眼中的人类有多抽象",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374394&topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E7%9C%BC%E4%B8%AD%E7%9A%84%E4%BA%BA%E7%B1%BB%E6%9C%89%E5%A4%9A%E6%8A%BD%E8%B1%A1",
-      "heat": 77598,
+      "heat": 25722,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648077+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878884+08:00"
     },
     {
       "id": "tieba_84b1819b0a44",
       "platform": "tieba",
       "title": "CS2玩家开箱爆出极品周边",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374359&topic_name=CS2%E7%8E%A9%E5%AE%B6%E5%BC%80%E7%AE%B1%E7%88%86%E5%87%BA%E6%9E%81%E5%93%81%E5%91%A8%E8%BE%B9",
-      "heat": 56720,
+      "heat": 24130,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648080+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878888+08:00"
     },
     {
       "id": "tieba_06745ccfec96",
       "platform": "tieba",
       "title": "武道会昆虫级4强开打",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374659&topic_name=%E6%AD%A6%E9%81%93%E4%BC%9A%E6%98%86%E8%99%AB%E7%BA%A74%E5%BC%BA%E5%BC%80%E6%89%93",
-      "heat": 42826,
+      "heat": 17660,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648083+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878891+08:00"
     },
     {
       "id": "tieba_f27529eb284b",
       "platform": "tieba",
       "title": "TGA2026年度游戏大选",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374296&topic_name=TGA2026%E5%B9%B4%E5%BA%A6%E6%B8%B8%E6%88%8F%E5%A4%A7%E9%80%89",
-      "heat": 33768,
+      "heat": 14016,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648087+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878894+08:00"
     },
     {
       "id": "tieba_2c4023c650f4",
       "platform": "tieba",
       "title": "鸣潮无缘TGA玩家之声",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374332&topic_name=%E9%B8%A3%E6%BD%AE%E6%97%A0%E7%BC%98TGA%E7%8E%A9%E5%AE%B6%E4%B9%8B%E5%A3%B0",
-      "heat": 26975,
+      "heat": 13430,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648090+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878898+08:00"
     },
     {
       "id": "tieba_326be657342e",
       "platform": "tieba",
       "title": "你见过的最强雪人",
       "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374346&topic_name=%E4%BD%A0%E8%A7%81%E8%BF%87%E7%9A%84%E6%9C%80%E5%BC%BA%E9%9B%AA%E4%BA%BA",
-      "heat": 25840,
+      "heat": 11177,
       "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648092+08:00"
+      "fetched_at": "2026-12-16T00:31:14.878902+08:00"
     },
     {
-      "id": "tieba_ee597da7c9fa",
-      "platform": "tieba",
-      "title": "大肥鱼整活给吧友画头像",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374282&topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E6%95%B4%E6%B4%BB%E7%BB%99%E5%90%A7%E5%8F%8B%E7%94%BB%E5%A4%B4%E5%83%8F",
-      "heat": 20052,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648095+08:00"
-    },
-    {
-      "id": "tieba_698dcb06de53",
-      "platform": "tieba",
-      "title": "影之刃零获TGA最佳动作游戏",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374283&topic_name=%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E8%8E%B7TGA%E6%9C%80%E4%BD%B3%E5%8A%A8%E4%BD%9C%E6%B8%B8%E6%88%8F",
-      "heat": 14608,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648098+08:00"
-    },
-    {
-      "id": "ithome_rss_abd05b6ab408",
+      "id": "ithome_rss_ad1260bf42f2",
       "platform": "ithome_rss",
-      "title": "“破纪录橙”上线：奔驰 AMG GT 四门版可选装 GT XX 概念车风格套件",
-      "url": "https://www.ithome.com/1/041/971.htm",
-      "heat": 14000,
+      "title": "山灵 M1 PLUS 播放器新增“千山翠”配色，998 元",
+      "url": "https://www.ithome.com/1/042/486.htm",
+      "heat": 9069,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193741+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643060+08:00"
     },
     {
-      "id": "tieba_8667700b0724",
-      "platform": "tieba",
-      "title": "武动问卷提纯爱引吧友热议",
-      "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374124&topic_name=%E6%AD%A6%E5%8A%A8%E9%97%AE%E5%8D%B7%E6%8F%90%E7%BA%AF%E7%88%B1%E5%BC%95%E5%90%A7%E5%8F%8B%E7%83%AD%E8%AE%AE",
-      "heat": 11950,
-      "category": "news",
-      "fetched_at": "2026-12-15T12:55:03.648101+08:00"
-    },
-    {
-      "id": "ithome_rss_3edd2e79ed28",
+      "id": "ithome_rss_2a5a81171366",
       "platform": "ithome_rss",
-      "title": "Origin Code Vortex EVO DDR5 内存模组上市：24GB×2 EXPO ULL 套条，5999 元",
-      "url": "https://www.ithome.com/1/041/918.htm",
-      "heat": 5999,
+      "title": "谷歌分析 6000 万次 AI 交互：年轻人引领全球 AI 普及，AI 已渗透多数职业",
+      "url": "https://www.ithome.com/1/042/513.htm",
+      "heat": 6000,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193905+08:00"
+      "fetched_at": "2026-12-16T00:31:02.642969+08:00"
     },
     {
-      "id": "ithome_rss_504fc5c48776",
-      "platform": "ithome_rss",
-      "title": "探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资",
-      "url": "https://www.ithome.com/1/041/977.htm",
-      "heat": 5495,
+      "id": "arxiv_ai_218779ff1103",
+      "platform": "arxiv_ai",
+      "title": "Physics-Informed Learning for Quadrotor Dynamics",
+      "url": "https://arxiv.org/abs/2612.19549",
+      "heat": 2612,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193693+08:00"
+      "fetched_at": "2026-12-16T00:30:54.229384+08:00"
     },
     {
-      "id": "juejin_d860d6264928",
-      "platform": "juejin",
-      "title": "Java 线程池队列从 20 调到 1000，为什么前 60 秒平均吞吐量下降约 25%？",
-      "url": "https://juejin.cn/post/7719096262658785320",
-      "heat": 3600,
+      "id": "arxiv_ai_ba4d10312630",
+      "platform": "arxiv_ai",
+      "title": "Symbolic Harness: A Topology-Agnostic Derive-and-Reason Framework for Analog Design",
+      "url": "https://arxiv.org/abs/2612.19545",
+      "heat": 2612,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686424+08:00"
+      "fetched_at": "2026-12-16T00:30:54.229379+08:00"
     },
     {
-      "id": "ithome_rss_d0fc369b6e6b",
-      "platform": "ithome_rss",
-      "title": "“新”瓶装旧酒：曝部分复产英伟达 GeForce RTX 3070 Ti 显卡采用 2022 年产 GPU 核心",
-      "url": "https://www.ithome.com/1/041/929.htm",
-      "heat": 3070,
+      "id": "arxiv_ai_c2c58ab745e3",
+      "platform": "arxiv_ai",
+      "title": "Auditable vision language model consensus for citywide property condition monitoring",
+      "url": "https://arxiv.org/abs/2612.19513",
+      "heat": 2612,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193856+08:00"
+      "fetched_at": "2026-12-16T00:30:54.229373+08:00"
+    },
+    {
+      "id": "arxiv_ai_83d8874a12a2",
+      "platform": "arxiv_ai",
+      "title": "Understanding Complementarity Among Process Reward Models",
+      "url": "https://arxiv.org/abs/2612.19505",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229367+08:00"
+    },
+    {
+      "id": "arxiv_ai_2333ae5c70b4",
+      "platform": "arxiv_ai",
+      "title": "Just Redefine the Portal: Freeing Agent Context Management from Prefix-Cache Awareness",
+      "url": "https://arxiv.org/abs/2612.19499",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229362+08:00"
+    },
+    {
+      "id": "arxiv_ai_1f32f888bf69",
+      "platform": "arxiv_ai",
+      "title": "A Workforce Agent for Labor Market Question and Answering",
+      "url": "https://arxiv.org/abs/2612.19497",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229355+08:00"
+    },
+    {
+      "id": "arxiv_ai_72fec67c8797",
+      "platform": "arxiv_ai",
+      "title": "The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?",
+      "url": "https://arxiv.org/abs/2612.19471",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229349+08:00"
+    },
+    {
+      "id": "arxiv_ai_ed3b57ab9e38",
+      "platform": "arxiv_ai",
+      "title": "The Anatomy of AI-Assisted Mathematical Discovery: What Works, What Fails, and Why",
+      "url": "https://arxiv.org/abs/2612.19445",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229342+08:00"
+    },
+    {
+      "id": "arxiv_ai_67262f697ad8",
+      "platform": "arxiv_ai",
+      "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+      "url": "https://arxiv.org/abs/2612.19432",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229335+08:00"
+    },
+    {
+      "id": "arxiv_ai_12f6990fece5",
+      "platform": "arxiv_ai",
+      "title": "When Do Explicit Verifier Verdicts Help LLM Agents? Evidence Quality and Repair in Self-Correction",
+      "url": "https://arxiv.org/abs/2612.19424",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229327+08:00"
+    },
+    {
+      "id": "arxiv_ai_7f8faeb23f1a",
+      "platform": "arxiv_ai",
+      "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+      "url": "https://arxiv.org/abs/2612.19414",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229320+08:00"
+    },
+    {
+      "id": "arxiv_ai_0c3698e83fe9",
+      "platform": "arxiv_ai",
+      "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.19412",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229313+08:00"
+    },
+    {
+      "id": "arxiv_ai_1163b16d9499",
+      "platform": "arxiv_ai",
+      "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+      "url": "https://arxiv.org/abs/2612.19411",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229307+08:00"
+    },
+    {
+      "id": "arxiv_ai_03ee858a40b2",
+      "platform": "arxiv_ai",
+      "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+      "url": "https://arxiv.org/abs/2612.19407",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229300+08:00"
+    },
+    {
+      "id": "arxiv_ai_4b6cd463a137",
+      "platform": "arxiv_ai",
+      "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+      "url": "https://arxiv.org/abs/2612.19399",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229292+08:00"
+    },
+    {
+      "id": "arxiv_ai_81d76d523413",
+      "platform": "arxiv_ai",
+      "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+      "url": "https://arxiv.org/abs/2612.19368",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229281+08:00"
+    },
+    {
+      "id": "arxiv_ai_acb4ca554919",
+      "platform": "arxiv_ai",
+      "title": "Automating Auditing Games of Sandbagging",
+      "url": "https://arxiv.org/abs/2612.19345",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229254+08:00"
+    },
+    {
+      "id": "arxiv_ai_be3e6a6b052a",
+      "platform": "arxiv_ai",
+      "title": "Reliability for Analytics Agents: One-Hop Retrieval, Deterministic Computation, and Single-Source Truth Maintenance",
+      "url": "https://arxiv.org/abs/2612.19310",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229244+08:00"
+    },
+    {
+      "id": "arxiv_ai_87f5e58a025e",
+      "platform": "arxiv_ai",
+      "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+      "url": "https://arxiv.org/abs/2612.19294",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229237+08:00"
+    },
+    {
+      "id": "arxiv_ai_97a5d63ec611",
+      "platform": "arxiv_ai",
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "url": "https://arxiv.org/abs/2612.19277",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229231+08:00"
+    },
+    {
+      "id": "arxiv_ai_ac75044bebf8",
+      "platform": "arxiv_ai",
+      "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+      "url": "https://arxiv.org/abs/2612.19276",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229224+08:00"
+    },
+    {
+      "id": "arxiv_ai_404e9af249ad",
+      "platform": "arxiv_ai",
+      "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+      "url": "https://arxiv.org/abs/2612.19275",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229217+08:00"
+    },
+    {
+      "id": "arxiv_ai_351a7b23b7d1",
+      "platform": "arxiv_ai",
+      "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+      "url": "https://arxiv.org/abs/2612.19234",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229210+08:00"
+    },
+    {
+      "id": "arxiv_ai_d2c1858cf723",
+      "platform": "arxiv_ai",
+      "title": "Sphota-240M Technical Report: Meaning-First Language Modelling at Sub-Billion Scale",
+      "url": "https://arxiv.org/abs/2612.19228",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229203+08:00"
+    },
+    {
+      "id": "arxiv_ai_1ee28c43dc70",
+      "platform": "arxiv_ai",
+      "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+      "url": "https://arxiv.org/abs/2612.19215",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229195+08:00"
+    },
+    {
+      "id": "arxiv_ai_af2727321d5e",
+      "platform": "arxiv_ai",
+      "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+      "url": "https://arxiv.org/abs/2612.19200",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229188+08:00"
+    },
+    {
+      "id": "arxiv_ai_bca07c87b391",
+      "platform": "arxiv_ai",
+      "title": "ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure",
+      "url": "https://arxiv.org/abs/2612.19157",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229179+08:00"
+    },
+    {
+      "id": "arxiv_ai_42e1e83936c4",
+      "platform": "arxiv_ai",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "url": "https://arxiv.org/abs/2612.19067",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229172+08:00"
+    },
+    {
+      "id": "arxiv_ai_542b6070f4b3",
+      "platform": "arxiv_ai",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "url": "https://arxiv.org/abs/2612.19057",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229164+08:00"
+    },
+    {
+      "id": "arxiv_ai_2828ca507aaa",
+      "platform": "arxiv_ai",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.19048",
+      "heat": 2612,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:54.229140+08:00"
     },
     {
       "id": "arxiv_cl_ff0393ce6a0c",
@@ -1474,276 +1717,6 @@
       "fetched_at": "2026-12-15T12:54:46.947758+08:00"
     },
     {
-      "id": "arxiv_ai_56e87b551afb",
-      "platform": "arxiv_ai",
-      "title": "CaliDoc: Calibrated Field-Level Risk and Annotation Auditing for Document Information Extraction",
-      "url": "https://arxiv.org/abs/2612.17853",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523932+08:00"
-    },
-    {
-      "id": "arxiv_ai_c011ec205f69",
-      "platform": "arxiv_ai",
-      "title": "Policy-Governed Progressive Autonomy for Vision Agents",
-      "url": "https://arxiv.org/abs/2612.17843",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523925+08:00"
-    },
-    {
-      "id": "arxiv_ai_5ef8d2efa8db",
-      "platform": "arxiv_ai",
-      "title": "Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers",
-      "url": "https://arxiv.org/abs/2612.17823",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523919+08:00"
-    },
-    {
-      "id": "arxiv_ai_d867ead65488",
-      "platform": "arxiv_ai",
-      "title": "Artificial Intelligence and Machine Learning in Emergency Evacuation Systems: State-of-Art, Challenges and Opportunities",
-      "url": "https://arxiv.org/abs/2612.17814",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523912+08:00"
-    },
-    {
-      "id": "arxiv_ai_c5382298a343",
-      "platform": "arxiv_ai",
-      "title": "Planeswalkers: Grassmannian Learning for Parameter-Efficient Fine-Tuning",
-      "url": "https://arxiv.org/abs/2612.17813",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523905+08:00"
-    },
-    {
-      "id": "arxiv_ai_f60ac9e38f23",
-      "platform": "arxiv_ai",
-      "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems",
-      "url": "https://arxiv.org/abs/2612.17804",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523898+08:00"
-    },
-    {
-      "id": "arxiv_ai_1d2f4e3e14c8",
-      "platform": "arxiv_ai",
-      "title": "How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists",
-      "url": "https://arxiv.org/abs/2612.17801",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523891+08:00"
-    },
-    {
-      "id": "arxiv_ai_b44f9188cf7f",
-      "platform": "arxiv_ai",
-      "title": "PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems",
-      "url": "https://arxiv.org/abs/2612.17799",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523883+08:00"
-    },
-    {
-      "id": "arxiv_ai_837b1417942c",
-      "platform": "arxiv_ai",
-      "title": "IIT Patna at \"ICMI 2026 Grand Challenge on Cross-Cultural Misogynistic Meme Detection (CC-MMD)\"",
-      "url": "https://arxiv.org/abs/2612.17797",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523876+08:00"
-    },
-    {
-      "id": "arxiv_ai_663594fb3248",
-      "platform": "arxiv_ai",
-      "title": "CALM: Construct Alignment in Language Models",
-      "url": "https://arxiv.org/abs/2612.17769",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523869+08:00"
-    },
-    {
-      "id": "arxiv_ai_771411262fe4",
-      "platform": "arxiv_ai",
-      "title": "SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification",
-      "url": "https://arxiv.org/abs/2612.17756",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523863+08:00"
-    },
-    {
-      "id": "arxiv_ai_8fd0f247147d",
-      "platform": "arxiv_ai",
-      "title": "IIT Patna at \"ICDAR 2026 Competition on Information Extraction from Atomic Layer Deposition/Etching (ALD/E) Scientific Figures\"",
-      "url": "https://arxiv.org/abs/2612.17751",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523856+08:00"
-    },
-    {
-      "id": "arxiv_ai_ce80c7203848",
-      "platform": "arxiv_ai",
-      "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
-      "url": "https://arxiv.org/abs/2612.17741",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523848+08:00"
-    },
-    {
-      "id": "arxiv_ai_c5baf97481a2",
-      "platform": "arxiv_ai",
-      "title": "ReWARD: Cross-Domain Reward Estimation with Aligned Representation Directions for Level Generation via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.17732",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523841+08:00"
-    },
-    {
-      "id": "arxiv_ai_a189c10ad394",
-      "platform": "arxiv_ai",
-      "title": "Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles",
-      "url": "https://arxiv.org/abs/2612.17689",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523832+08:00"
-    },
-    {
-      "id": "arxiv_ai_d24be8f3a3b9",
-      "platform": "arxiv_ai",
-      "title": "Putting Out-of-Distribution Detection into Clinical Practice: Safeguarding ADFICE_IT Fall Risk Predictions for Underrepresented Patients",
-      "url": "https://arxiv.org/abs/2612.17669",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523825+08:00"
-    },
-    {
-      "id": "arxiv_ai_a4681101182a",
-      "platform": "arxiv_ai",
-      "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
-      "url": "https://arxiv.org/abs/2612.17637",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523817+08:00"
-    },
-    {
-      "id": "arxiv_ai_2e9721221b1d",
-      "platform": "arxiv_ai",
-      "title": "KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming",
-      "url": "https://arxiv.org/abs/2612.17594",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523810+08:00"
-    },
-    {
-      "id": "arxiv_ai_108cc9e88bef",
-      "platform": "arxiv_ai",
-      "title": "The Agreement Trap in Human-AI Decision-Making",
-      "url": "https://arxiv.org/abs/2612.17588",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523803+08:00"
-    },
-    {
-      "id": "arxiv_ai_f00d936b0a3d",
-      "platform": "arxiv_ai",
-      "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
-      "url": "https://arxiv.org/abs/2612.17521",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523797+08:00"
-    },
-    {
-      "id": "arxiv_ai_9dcfdfd8d496",
-      "platform": "arxiv_ai",
-      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "url": "https://arxiv.org/abs/2612.17495",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523789+08:00"
-    },
-    {
-      "id": "arxiv_ai_93af852a8f65",
-      "platform": "arxiv_ai",
-      "title": "When Should Agents Build Reusable Tools?",
-      "url": "https://arxiv.org/abs/2612.17463",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523783+08:00"
-    },
-    {
-      "id": "arxiv_ai_32289b1457c7",
-      "platform": "arxiv_ai",
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "url": "https://arxiv.org/abs/2612.17453",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523776+08:00"
-    },
-    {
-      "id": "arxiv_ai_b97946915d50",
-      "platform": "arxiv_ai",
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "url": "https://arxiv.org/abs/2612.17452",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523768+08:00"
-    },
-    {
-      "id": "arxiv_ai_99ac5be2c408",
-      "platform": "arxiv_ai",
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523759+08:00"
-    },
-    {
-      "id": "arxiv_ai_7c7b2ef447db",
-      "platform": "arxiv_ai",
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523753+08:00"
-    },
-    {
-      "id": "arxiv_ai_7a30cde7b544",
-      "platform": "arxiv_ai",
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523745+08:00"
-    },
-    {
-      "id": "arxiv_ai_f93fd7810624",
-      "platform": "arxiv_ai",
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523738+08:00"
-    },
-    {
-      "id": "arxiv_ai_5f43663dd3d2",
-      "platform": "arxiv_ai",
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523728+08:00"
-    },
-    {
-      "id": "arxiv_ai_3931013865b9",
-      "platform": "arxiv_ai",
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "heat": 2612,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:45.523710+08:00"
-    },
-    {
       "id": "arxiv_cv_b80eb72cd698",
       "platform": "arxiv_cv",
       "title": "ReSwap: Do Image Editing Judges Match Changes to the Request?",
@@ -2014,148 +1987,211 @@
       "fetched_at": "2026-12-12T04:41:53.066926+08:00"
     },
     {
-      "id": "ithome_rss_682403b872ae",
+      "id": "ithome_rss_23a04b8d0804",
       "platform": "ithome_rss",
-      "title": "Perplexity 企业估值达 350 亿美元，2026 年营收大增 4.5 倍",
-      "url": "https://www.ithome.com/1/041/957.htm",
-      "heat": 2345,
+      "title": "全球仅 2077 块，玩家称希捷擅自丢弃送保的《赛博朋克 2077》限量版 SSD 并拒赔",
+      "url": "https://www.ithome.com/1/042/495.htm",
+      "heat": 2077,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193764+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643008+08:00"
     },
     {
-      "id": "ithome_rss_970b8e6b5bec",
+      "id": "ithome_rss_1be7151d5e7d",
       "platform": "ithome_rss",
-      "title": "古尔曼：苹果或于明年秋季停售搭载 Mini LED 屏的 MacBook Pro 机型",
-      "url": "https://www.ithome.com/1/041/889.htm",
-      "heat": 2026,
+      "title": "LG Innotek 宣布向半导体基板领域投资 3 万亿韩元，提升 FC-BGA 基板产能",
+      "url": "https://www.ithome.com/1/042/487.htm",
+      "heat": 2029,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193942+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643054+08:00"
     },
     {
-      "id": "ithome_rss_14d8a7a39503",
+      "id": "ithome_rss_7e41934fb46c",
       "platform": "ithome_rss",
-      "title": "富士胶片提醒：别用 AI 魔改固件，会让相机变砖",
-      "url": "https://www.ithome.com/1/041/910.htm",
-      "heat": 2026,
+      "title": "梅赛德斯-AMG GLC 53 纯电 SUV 发布：671 马力，续航超 600 公里",
+      "url": "https://www.ithome.com/1/042/497.htm",
+      "heat": 2028,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193927+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643002+08:00"
     },
     {
-      "id": "ithome_rss_b6a15540def1",
+      "id": "ithome_rss_65312cd70886",
       "platform": "ithome_rss",
-      "title": "美团 AI 浏览器 Tabbit 2.0 上线，中文名“页问”同步启用",
-      "url": "https://www.ithome.com/1/041/919.htm",
-      "heat": 2026,
+      "title": "Omdia：通用 DRAM 内存价格将在 2028 年转跌 12%，2029 年再跌 30%",
+      "url": "https://www.ithome.com/1/042/512.htm",
+      "heat": 2028,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193897+08:00"
+      "fetched_at": "2026-12-16T00:31:02.642977+08:00"
     },
     {
-      "id": "ithome_rss_b23664814262",
+      "id": "ithome_rss_f51fcfd5af03",
       "platform": "ithome_rss",
-      "title": "ROG 龙鳞 2 ACE Mini 鼠标首发：常规版 799 元，Demon1 联名款 899 元",
-      "url": "https://www.ithome.com/1/041/920.htm",
-      "heat": 2026,
+      "title": "850 亿日元成交：瑞萨官宣收购夏普三重龟山二厂，将改建为半导体工厂",
+      "url": "https://www.ithome.com/1/042/470.htm",
+      "heat": 2027,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193889+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643137+08:00"
     },
     {
-      "id": "ithome_rss_38b499018429",
+      "id": "ithome_rss_9779597b9219",
       "platform": "ithome_rss",
-      "title": "库克和特努斯齐发声：苹果将捐款支持甘肃地震救援和灾后重建工作",
-      "url": "https://www.ithome.com/1/041/921.htm",
-      "heat": 2026,
+      "title": "任天堂《密特罗德绝境嗜生》专场直面会定档 2027 年 1 月 7 日",
+      "url": "https://www.ithome.com/1/042/484.htm",
+      "heat": 2027,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193879+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643066+08:00"
     },
     {
-      "id": "ithome_rss_8f6a4f80c722",
+      "id": "ithome_rss_f47b4d05b1aa",
       "platform": "ithome_rss",
-      "title": "到手 179 元：小米智能屏显开关 2（双开四键）开售，单火、零火均可用",
-      "url": "https://www.ithome.com/1/041/923.htm",
-      "heat": 2026,
+      "title": "甲骨文：提前交付 OpenAI 超级数据中心，预计 2028 财年下半年现金流转正",
+      "url": "https://www.ithome.com/1/042/490.htm",
+      "heat": 2027,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193864+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643041+08:00"
     },
     {
-      "id": "ithome_rss_9fd2e4027673",
+      "id": "ithome_rss_5a3be134c6f6",
       "platform": "ithome_rss",
-      "title": "八位堂 GC 蓝牙手柄国行发售：设计灵感源自 GameCube 控制器，本体 269 元",
-      "url": "https://www.ithome.com/1/041/938.htm",
-      "heat": 2026,
+      "title": "OpenAI：2027 年将成为智能体企业元年",
+      "url": "https://www.ithome.com/1/042/501.htm",
+      "heat": 2027,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193841+08:00"
+      "fetched_at": "2026-12-16T00:31:02.642989+08:00"
     },
     {
-      "id": "ithome_rss_a129d10a2669",
+      "id": "ithome_rss_bf27b361ae4a",
       "platform": "ithome_rss",
-      "title": "甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%",
-      "url": "https://www.ithome.com/1/041/942.htm",
+      "title": "法拉第未来官宣放弃造车后：贾跃亭及高管以自有资金无折扣增持，每股 0.5 美元",
+      "url": "https://www.ithome.com/1/042/469.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193816+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643143+08:00"
     },
     {
-      "id": "ithome_rss_966ea2cd8217",
+      "id": "ithome_rss_3422ae3597d5",
       "platform": "ithome_rss",
-      "title": "三星 Galaxy Z Fold9/Ultra 国际版折叠手机曝光，深灰色打头阵",
-      "url": "https://www.ithome.com/1/041/946.htm",
+      "title": "OWC 推出 Atlas 读卡器：CFExpress Type A+SD 双卡槽，专为索尼用户打造",
+      "url": "https://www.ithome.com/1/042/472.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193809+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643131+08:00"
     },
     {
-      "id": "ithome_rss_af2a18e63dcf",
+      "id": "ithome_rss_37ec65a94528",
       "platform": "ithome_rss",
-      "title": "七彩虹 COLORFIRE 灵创 Mini Pro 迷你主机即将上市，基于 \"Gorgon Halo\"",
-      "url": "https://www.ithome.com/1/041/947.htm",
+      "title": "《艾尔登法环》《黑暗之魂 2》《小小梦魇》等游戏加入微软 Xbox 实体光盘转数字版计划",
+      "url": "https://www.ithome.com/1/042/474.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193800+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643117+08:00"
     },
     {
-      "id": "ithome_rss_b1649b17380b",
+      "id": "ithome_rss_7f253da3e715",
       "platform": "ithome_rss",
-      "title": "三星 Galaxy XCover 8 Pro Scan 三防手机曝光，内置 RFID 扫描",
-      "url": "https://www.ithome.com/1/041/952.htm",
+      "title": "微星推出全铝三模磁轴键盘 STRIKE 700 WIRELESS 8K HE，65% 配列",
+      "url": "https://www.ithome.com/1/042/476.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193780+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643111+08:00"
     },
     {
-      "id": "ithome_rss_9f4b9423f5f0",
+      "id": "ithome_rss_d718b2181be4",
       "platform": "ithome_rss",
-      "title": "欧盟拟立法禁止 AI 解雇员工，要求重大雇佣决策必须由人类做出",
-      "url": "https://www.ithome.com/1/041/956.htm",
+      "title": "用户催更澎湃 OS 系统信号堆叠功能，小米王乐回应称“预备备了”",
+      "url": "https://www.ithome.com/1/042/477.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193771+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643104+08:00"
     },
     {
-      "id": "ithome_rss_eec4b221b3b5",
+      "id": "ithome_rss_d8c3ad5aa8aa",
       "platform": "ithome_rss",
-      "title": "53 年禁令有望终结，美参议院全票通过《超音速航空现代化法案》",
-      "url": "https://www.ithome.com/1/041/969.htm",
+      "title": "赛力斯张正萍强调：鸿蒙智行强则问界强，问界强则鸿蒙智行更强",
+      "url": "https://www.ithome.com/1/042/481.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193756+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643085+08:00"
     },
     {
-      "id": "ithome_rss_9777a79dcb3a",
+      "id": "ithome_rss_4a00383d87aa",
       "platform": "ithome_rss",
-      "title": "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU",
-      "url": "https://www.ithome.com/1/041/973.htm",
+      "title": "Apple Home Collection 智能家居配件海外开售：含 LG 摄像头、门铃及智能门锁等",
+      "url": "https://www.ithome.com/1/042/482.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193722+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643080+08:00"
     },
     {
-      "id": "ithome_rss_464012beff75",
+      "id": "ithome_rss_1d7da5f06719",
       "platform": "ithome_rss",
-      "title": "CDPR 揭秘 Lady Gaga 饰演的《巫师 4》反派角色：足智多谋，并非吸血鬼",
-      "url": "https://www.ithome.com/1/041/976.htm",
+      "title": "消息称小米 SU7 加长版（SU9）现身北京市通州区，支持后轮转向",
+      "url": "https://www.ithome.com/1/042/488.htm",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193712+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643047+08:00"
+    },
+    {
+      "id": "ithome_rss_ce037fe4e4bf",
+      "platform": "ithome_rss",
+      "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+      "url": "https://www.ithome.com/1/042/492.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.643035+08:00"
+    },
+    {
+      "id": "ithome_rss_c3f499e0030b",
+      "platform": "ithome_rss",
+      "title": "苹果 Apple Music 推出「自拍自唱」功能：用 iPhone 一边 K 歌一边录视频",
+      "url": "https://www.ithome.com/1/042/491.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.643028+08:00"
+    },
+    {
+      "id": "ithome_rss_a44c6f216238",
+      "platform": "ithome_rss",
+      "title": "《魔兽世界》12.2“临界蚀刻”延期更新，为打磨质量留出更多时间",
+      "url": "https://www.ithome.com/1/042/493.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.643021+08:00"
+    },
+    {
+      "id": "ithome_rss_8d69edc89b71",
+      "platform": "ithome_rss",
+      "title": "《我爱我家》AI 续集因侵权下架：作者致歉称出于喜爱与怀念制作，已第一时间删除",
+      "url": "https://www.ithome.com/1/042/494.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.643015+08:00"
+    },
+    {
+      "id": "ithome_rss_06dbc3b890d5",
+      "platform": "ithome_rss",
+      "title": "Steam 新一周游戏销量榜：《酒鬼女神的酒诡》登顶，《GTA 5 增强版》依然在榜",
+      "url": "https://www.ithome.com/1/042/496.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.642996+08:00"
+    },
+    {
+      "id": "ithome_rss_54ff5cb713a5",
+      "platform": "ithome_rss",
+      "title": "塔防游戏《植物大战僵尸 2》鸿蒙版官宣明日上线，号称“还是原来的味道”",
+      "url": "https://www.ithome.com/1/042/511.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.642983+08:00"
+    },
+    {
+      "id": "ithome_rss_dbee63e34cba",
+      "platform": "ithome_rss",
+      "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
+      "url": "https://www.ithome.com/1/042/514.htm",
+      "heat": 2026,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:31:02.642946+08:00"
     },
     {
       "id": "sspai_1cdfb12fb47b",
@@ -2164,7 +2200,7 @@
       "url": "https://sspai.com/post/120643",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524851+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094310+08:00"
     },
     {
       "id": "sspai_4b78ddc9d995",
@@ -2173,214 +2209,61 @@
       "url": "https://sspai.com/post/120722",
       "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524818+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094276+08:00"
     },
     {
-      "id": "ithome_rss_269816a7ca69",
-      "platform": "ithome_rss",
-      "title": "大众汽车被印度追税 12 亿美元：申诉遭法院驳回，80 年才能赚回来",
-      "url": "https://www.ithome.com/1/041/940.htm",
-      "heat": 2025,
+      "id": "sspai_d1cfda8c7d71",
+      "platform": "sspai",
+      "title": "这个跨年夜，来贵阳和科技一起过节",
+      "url": "https://sspai.com/post/120730",
+      "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193826+08:00"
+      "fetched_at": "2026-12-16T00:30:53.094248+08:00"
     },
     {
-      "id": "ithome_rss_cd0d1d400a1c",
-      "platform": "ithome_rss",
-      "title": "国家统计局：今年前 11 个月即时配送平台交易额增长 17.1%",
-      "url": "https://www.ithome.com/1/041/972.htm",
-      "heat": 2025,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193733+08:00"
-    },
-    {
-      "id": "ithome_rss_191047589a58",
-      "platform": "ithome_rss",
-      "title": "台积电放豪言：目标 2029 年实现最高 830 倍 AI 内存带宽跃升，采用 3D 堆叠 SRAM",
-      "url": "https://www.ithome.com/1/041/970.htm",
-      "heat": 2024,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193749+08:00"
-    },
-    {
-      "id": "ithome_rss_a9e03bac6087",
-      "platform": "ithome_rss",
-      "title": "重拳出击：多国警方联合打击勒索软件组织 \"Akira\"",
-      "url": "https://www.ithome.com/1/041/893.htm",
-      "heat": 2023,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193933+08:00"
-    },
-    {
-      "id": "ithome_rss_29fa8e1dd5ae",
-      "platform": "ithome_rss",
-      "title": "巴菲特遗嘱细节曝光：妻子获 1 亿美元，三个子女每人 2000 万美元",
-      "url": "https://www.ithome.com/1/041/922.htm",
-      "heat": 2000,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193871+08:00"
-    },
-    {
-      "id": "ithome_rss_5ce2d2235000",
-      "platform": "ithome_rss",
-      "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍",
-      "url": "https://www.ithome.com/1/041/933.htm",
-      "heat": 1214,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193848+08:00"
-    },
-    {
-      "id": "juejin_b004c864f9e7",
+      "id": "juejin_9e3d793c9e70",
       "platform": "juejin",
-      "title": "DeepSeek V4.1-Flash-1214 基准成绩的框架、复测与子集口径",
-      "url": "https://juejin.cn/post/7719090366804967450",
-      "heat": 1214,
+      "title": "2026 年 12 月 GitHub 热门 AI 项目盘点：8 个值得关注的开源新星",
+      "url": "https://juejin.cn/post/7719378244328341513",
+      "heat": 2026,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686400+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000882+08:00"
     },
     {
-      "id": "ithome_rss_90aaee604249",
+      "id": "juejin_d79bc635c0b0",
+      "platform": "juejin",
+      "title": "FDE的使命：将AI战力转为公司业绩",
+      "url": "https://juejin.cn/post/7719335441979850792",
+      "heat": 2025,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:49.000845+08:00"
+    },
+    {
+      "id": "ithome_rss_c5c98992a73a",
       "platform": "ithome_rss",
-      "title": "11 月我国工业机器人产量同比增长 17.2%，3D 打印设备产量大增 75.3%",
-      "url": "https://www.ithome.com/1/041/916.htm",
-      "heat": 269,
+      "title": "绘王推出 Kamvas 12 (Gen3) 数位屏，选用 12.2\" WUGXA 60Hz 面板",
+      "url": "https://www.ithome.com/1/042/479.htm",
+      "heat": 1920,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193913+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643098+08:00"
     },
     {
-      "id": "ithome_rss_d98990edb41e",
+      "id": "ithome_rss_86ccc900b63e",
       "platform": "ithome_rss",
-      "title": "Anthropic CEO 阿莫迪：AI 发展必须建立“熔断机制”",
-      "url": "https://www.ithome.com/1/041/951.htm",
-      "heat": 0,
+      "title": "绿联海外推出 PB730 充电宝：双自带线、多口最大功率 165W、25000mAh",
+      "url": "https://www.ithome.com/1/042/483.htm",
+      "heat": 1005,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:51.193791+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643073+08:00"
     },
     {
-      "id": "hn_78c409ba492a",
-      "platform": "hn",
-      "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "id": "ithome_rss_c9117c800c58",
+      "platform": "ithome_rss",
+      "title": "Cloudflare CEO 普林斯：AI 将让网络更安全，但未来两年可能会有动荡期",
+      "url": "https://www.ithome.com/1/042/480.htm",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018632+08:00"
-    },
-    {
-      "id": "hn_178574c3ef3c",
-      "platform": "hn",
-      "title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018627+08:00"
-    },
-    {
-      "id": "hn_f05365aa77b0",
-      "platform": "hn",
-      "title": "Selected design of future euro banknotes",
-      "url": "https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018621+08:00"
-    },
-    {
-      "id": "hn_f7656b844e05",
-      "platform": "hn",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018616+08:00"
-    },
-    {
-      "id": "hn_b494e1cdc03c",
-      "platform": "hn",
-      "title": "3M open-weight models, and what's inside one",
-      "url": "https://ngrok.com/blog/open-weight-models",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018612+08:00"
-    },
-    {
-      "id": "hn_9e4c23238dab",
-      "platform": "hn",
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "url": "https://github.com/gradiated/grad",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018607+08:00"
-    },
-    {
-      "id": "hn_a15d4fd56823",
-      "platform": "hn",
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018601+08:00"
-    },
-    {
-      "id": "hn_99c8ca95195f",
-      "platform": "hn",
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018595+08:00"
-    },
-    {
-      "id": "hn_47acb22b4d4b",
-      "platform": "hn",
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018589+08:00"
-    },
-    {
-      "id": "hn_ea0cb4f5199d",
-      "platform": "hn",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018585+08:00"
-    },
-    {
-      "id": "hn_2379aeff6648",
-      "platform": "hn",
-      "title": "Permission received from Arm to keep running this site",
-      "url": "https://arm.jonpalmisc.com/?date=20261214",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018579+08:00"
-    },
-    {
-      "id": "hn_9440969fe7b8",
-      "platform": "hn",
-      "title": "Simulating iOS and Android",
-      "url": "https://peachsim.com/why",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018574+08:00"
-    },
-    {
-      "id": "hn_de96ba16ac64",
-      "platform": "hn",
-      "title": "Skydive",
-      "url": "https://openai.com/index/meet-skydive/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018570+08:00"
-    },
-    {
-      "id": "hn_84c8045a44d3",
-      "platform": "hn",
-      "title": "I got hacked and now treat local security with more care",
-      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-      "heat": 0,
-      "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018566+08:00"
+      "fetched_at": "2026-12-16T00:31:02.643092+08:00"
     },
     {
       "id": "hn_7d0a59788838",
@@ -2389,7 +2272,7 @@
       "url": "https://rfd.shared.oxide.computer/rfd/0801",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018560+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911791+08:00"
     },
     {
       "id": "hn_28312be00067",
@@ -2398,7 +2281,7 @@
       "url": "https://antcolonysimulation.com/",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018556+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911787+08:00"
     },
     {
       "id": "hn_7d47863c36b0",
@@ -2407,7 +2290,7 @@
       "url": "https://github.com/ds-kimi/keytremor",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018551+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911783+08:00"
     },
     {
       "id": "hn_91a65274cf43",
@@ -2416,7 +2299,16 @@
       "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018544+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911777+08:00"
+    },
+    {
+      "id": "hn_c7c40e0b7943",
+      "platform": "hn",
+      "title": "360-JEPA: Latent Prediction Is All You Need (2026)",
+      "url": "https://deepcybo-physai.github.io/360-JEPA/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911772+08:00"
     },
     {
       "id": "hn_60e02421c1d8",
@@ -2425,7 +2317,7 @@
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018536+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911766+08:00"
     },
     {
       "id": "hn_f2e3739dbf56",
@@ -2434,178 +2326,286 @@
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:49.018521+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911759+08:00"
     },
     {
-      "id": "sspai_3ac3a80d78c9",
-      "platform": "sspai",
-      "title": "如何看待可穿戴设备给出的健康建议？",
-      "url": "https://sspai.com/prime/story/how-credible-is-the-advice-from-wearable-devices",
+      "id": "hn_e7d90e21091d",
+      "platform": "hn",
+      "title": "Young adults are poor despite every metric which suggests otherwise",
+      "url": "https://twitter.com/JohannKurtz/status/2077113148524417439",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:44.524864+08:00"
+      "fetched_at": "2026-12-16T00:30:59.911754+08:00"
     },
     {
-      "id": "juejin_dd32048ce3bf",
+      "id": "hn_c2b057da1406",
+      "platform": "hn",
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911749+08:00"
+    },
+    {
+      "id": "hn_aac3cdfaf5c5",
+      "platform": "hn",
+      "title": "Haiku Activity and Contract Report, November 2026",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911743+08:00"
+    },
+    {
+      "id": "hn_4f12697df6b5",
+      "platform": "hn",
+      "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+      "url": "https://taggart-tech.com/edge/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911739+08:00"
+    },
+    {
+      "id": "hn_42d965e52329",
+      "platform": "hn",
+      "title": "End of the Road for Oracle VirtualBox",
+      "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911734+08:00"
+    },
+    {
+      "id": "hn_f74ac94146df",
+      "platform": "hn",
+      "title": "Open 486",
+      "url": "https://open486.com/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911729+08:00"
+    },
+    {
+      "id": "hn_501a0f934ddf",
+      "platform": "hn",
+      "title": "Beal's Conjecture Solved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911725+08:00"
+    },
+    {
+      "id": "hn_50ab06bca8cc",
+      "platform": "hn",
+      "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
+      "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911720+08:00"
+    },
+    {
+      "id": "hn_3e4e3285470f",
+      "platform": "hn",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911714+08:00"
+    },
+    {
+      "id": "hn_9e53aab2a774",
+      "platform": "hn",
+      "title": "The rich world's sexual recession is getting worse",
+      "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911709+08:00"
+    },
+    {
+      "id": "hn_5e20833e50d7",
+      "platform": "hn",
+      "title": "There's a difference between a programmer and vibecoder",
+      "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder/",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911703+08:00"
+    },
+    {
+      "id": "hn_c9139b02b077",
+      "platform": "hn",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911697+08:00"
+    },
+    {
+      "id": "hn_8062e9f62bc3",
+      "platform": "hn",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "heat": 0,
+      "category": "tech",
+      "fetched_at": "2026-12-16T00:30:59.911681+08:00"
+    },
+    {
+      "id": "juejin_1d8e58668c3c",
       "platform": "juejin",
-      "title": "一套配置多引擎通吃！SeaTunnel 3.1.0 上手实战",
-      "url": "https://juejin.cn/post/7719064515811672115",
+      "title": "Android系统服务 09：SystemServer从哪里启动",
+      "url": "https://juejin.cn/post/7719012921184141352",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686516+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000937+08:00"
     },
     {
-      "id": "juejin_ef1eb1978e4b",
+      "id": "juejin_54d54c23cf39",
       "platform": "juejin",
-      "title": "JitPDF：企业级 Web PDF 编辑器，直接嵌入业务系统",
-      "url": "https://juejin.cn/post/7719060235751129088",
+      "title": "为什么 Durable Runtime 正在成为 Agent 运行基础设施？",
+      "url": "https://juejin.cn/post/7719352198983434255",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686510+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000932+08:00"
     },
     {
-      "id": "juejin_bf0570d6307b",
+      "id": "juejin_99ce2c258d6d",
       "platform": "juejin",
-      "title": "AI 帮你做测试！Midscene Test 新手教程：从装环境到跑通第一条用例",
-      "url": "https://juejin.cn/post/7719066628310482995",
+      "title": "两个管理员同时删角色，RyFrame 怎么保住最后一个超级角色？（Rust + MySQL）",
+      "url": "https://juejin.cn/post/7719096030382112810",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686504+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000926+08:00"
     },
     {
-      "id": "juejin_19b014496e80",
+      "id": "juejin_72c590c8a4fc",
       "platform": "juejin",
-      "title": "@ohos/pulltorefresh 源码解读：手势、阻尼与七态状态机——下拉刷新是怎么炼成的",
-      "url": "https://juejin.cn/post/7719066628310548531",
+      "title": "Vite的静态资源处理把我整不会了",
+      "url": "https://juejin.cn/post/7719329245604806696",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686498+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000920+08:00"
     },
     {
-      "id": "juejin_771113acbd2e",
+      "id": "juejin_ed9984b3515d",
       "platform": "juejin",
-      "title": "堆了 300 万条消息那天，我把 MQ 选型表重画了一遍",
-      "url": "https://juejin.cn/post/7719064515811999795",
+      "title": "设计得很漂亮的AI音乐站只有3万流量，两个按钮的却跑到23万",
+      "url": "https://juejin.cn/post/7719329293152026660",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686492+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000916+08:00"
     },
     {
-      "id": "juejin_b72ecb3916f8",
+      "id": "juejin_f5cbea6f18e2",
       "platform": "juejin",
-      "title": "为什么我们删掉了 Agent 80% 的工具",
-      "url": "https://juejin.cn/post/7719012921184157736",
+      "title": "不 Root、不插 USB 线，我们怎么控制 Android 手机并让它一直在线？",
+      "url": "https://juejin.cn/post/7719048320681934858",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686486+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000911+08:00"
     },
     {
-      "id": "juejin_9b55e3f9b38a",
+      "id": "juejin_3d4e8466c0ce",
       "platform": "juejin",
-      "title": "一条决策要能自证，我给 AI 加了三个锁",
-      "url": "https://juejin.cn/post/7719044885031452691",
+      "title": "别再写 CRUD 了！我放弃拖拽低代码，把 Excel 当表单设计器，2000 行代码搞定动态表单",
+      "url": "https://juejin.cn/post/7719049794891792410",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686481+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000905+08:00"
     },
     {
-      "id": "juejin_5b64e064ef59",
+      "id": "juejin_1c4bc36c5f43",
       "platform": "juejin",
-      "title": "Codex（6.3 Astra）最新焚诀，快快快快快快。",
-      "url": "https://juejin.cn/post/7719077815522181156",
+      "title": "用 `mattpocock/skills` 跑了一段时间后，我 fork 改了一套更顺手的中文工程技能集",
+      "url": "https://juejin.cn/post/7719187592906260490",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686475+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000899+08:00"
     },
     {
-      "id": "juejin_93727d4d375a",
+      "id": "juejin_cfe460ca27cf",
       "platform": "juejin",
-      "title": "Java I/O 流与 Servlet 响应流完全入门指南",
-      "url": "https://juejin.cn/post/7718998076199141411",
+      "title": "langchainrust 多 Agent 崩溃恢复机制：子任务复用与重复执行控制",
+      "url": "https://juejin.cn/post/7719180554168877082",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686469+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000894+08:00"
     },
     {
-      "id": "juejin_812642698f35",
+      "id": "juejin_798476c58fc0",
       "platform": "juejin",
-      "title": "收敛业务通信代码：统一事件与消息发布 SDK 的设计实践",
-      "url": "https://juejin.cn/post/7718987446290497574",
+      "title": "商品图局部改字的工程拆解：字体匹配、透视估计与羽化贴回",
+      "url": "https://juejin.cn/post/7716428168567930890",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686463+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000888+08:00"
     },
     {
-      "id": "juejin_7d5f7af994b3",
+      "id": "juejin_3a352fce636d",
       "platform": "juejin",
-      "title": "目标价砍36%：Python拆英伟达收入账",
-      "url": "https://juejin.cn/post/7719110819489693759",
+      "title": "一文讲清图像处理中常用坐标系及使用",
+      "url": "https://juejin.cn/post/7719335441979457576",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686457+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000874+08:00"
     },
     {
-      "id": "juejin_bb282700efde",
+      "id": "juejin_6e6abc503ed8",
       "platform": "juejin",
-      "title": "Netty 之 EventLoopGroup",
-      "url": "https://juejin.cn/post/7718982527567495187",
+      "title": "Flutter——go_router详解",
+      "url": "https://juejin.cn/post/7719352198983991311",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686450+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000868+08:00"
     },
     {
-      "id": "juejin_72f2b05e7c7a",
+      "id": "juejin_9dbc6d2182b3",
       "platform": "juejin",
-      "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
-      "url": "https://juejin.cn/post/7719110819489841215",
+      "title": "从没有明确的数据层，到今天的 Repository",
+      "url": "https://juejin.cn/post/7719374224221569043",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686443+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000857+08:00"
     },
     {
-      "id": "juejin_edfcbff85d30",
+      "id": "juejin_5f3765bcd61e",
       "platform": "juejin",
-      "title": "解决SpringCloudGateway集成knife4j文档",
-      "url": "https://juejin.cn/post/7719038179030581274",
+      "title": "字节码入门：帧、指令集与怎么读 javap 命令的输出",
+      "url": "https://juejin.cn/post/7719405029431771163",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686430+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000852+08:00"
     },
     {
-      "id": "juejin_0e916c028232",
+      "id": "juejin_4a918cd224fd",
       "platform": "juejin",
-      "title": "AI 写新项目 89% 成功率，改老代码只剩 31%：问题不在代码，在你看不见的历史",
-      "url": "https://juejin.cn/post/7718989191179370496",
+      "title": "Flutter 之开发环境配置",
+      "url": "https://juejin.cn/post/7719378244328898569",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686416+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000839+08:00"
     },
     {
-      "id": "juejin_9ce26c399219",
+      "id": "juejin_7894bc35680b",
       "platform": "juejin",
-      "title": "给 Agent 造一台安全虚拟桌面：Loop 与 loop-sandbox 协作全拆解",
-      "url": "https://juejin.cn/post/7719001597484941331",
+      "title": "Java jar 如何防止被反编译？代码写的太烂，害怕被人发现",
+      "url": "https://juejin.cn/post/7719360294459834383",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686408+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000833+08:00"
     },
     {
-      "id": "juejin_1d8732234cdb",
+      "id": "juejin_c780164fdcd5",
       "platform": "juejin",
-      "title": "一次普通追问怎么吃掉 24 万 Token？用 40 行 Python 算清 Agent 上下文账本与 Prompt Cache 击穿陷阱",
-      "url": "https://juejin.cn/post/7719001714515804179",
+      "title": "封装通用骨架屏：从占位布局到两种切换写法",
+      "url": "https://juejin.cn/post/7719353213670031401",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686390+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000824+08:00"
     },
     {
-      "id": "juejin_a1883071f02a",
+      "id": "juejin_5546ed00e058",
       "platform": "juejin",
-      "title": "DS1214顶风更新，勇气可嘉，实力...",
-      "url": "https://juejin.cn/post/7719074274628042787",
+      "title": "ffmpeg使用",
+      "url": "https://juejin.cn/post/7719374224221896723",
       "heat": 0,
       "category": "tech",
-      "fetched_at": "2026-12-15T12:54:41.686369+08:00"
+      "fetched_at": "2026-12-16T00:30:49.000805+08:00"
     }
   ]
 }
